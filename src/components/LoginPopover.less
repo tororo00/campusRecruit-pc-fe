@@ -1,0 +1,55 @@
+.loginPopover {
+  position: fixed;
+  right: 50px;
+  top: 100px;
+  width: 352px;
+  height: 91px;
+  transition: all 0.3s ease-in-out;
+  transform: translate3d(182%, 0, 0);
+  :global {
+    .ant-popover-inner {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.2);
+    }
+  }
+}
+.contentWrap {
+  transition: all 0.8s ease-in-out;
+  transform: translate3d(182%, 0, 0);
+}
+.loginPopoverShow {
+  transform: translate3d(0, 0, 0);
+}
+.loginPopoverTitle {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #1b1b1b;
+  font-size: 14px;
+  font-weight: 500;
+}
+.loginPopoverClose {
+  cursor: pointer;
+  &:hover {
+    color: #f63218;
+  }
+}
+.loginPopoverBtn {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  :global {
+    .ant-btn {
+      border-radius: 4px;
+    }
+  }
+}
+.loginPopoverIcon {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  top: 27px;
+  right: -43px;
+}

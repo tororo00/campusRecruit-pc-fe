@@ -1,0 +1,240 @@
+.flexC() {
+  display: flex;
+  align-items: center;
+}
+
+.containerWrap {
+  :global {
+    .ant-modal {
+      width: 826px !important;
+      top: 50px;
+    }
+
+    .ant-modal-body {
+      padding: 20px 20px 0;
+    }
+
+    .ant-modal-close {
+      top: 4px;
+    }
+
+    .ant-table-thead > tr > th {
+      font-size: 14px;
+      font-family: PingFang SC;
+      font-weight: 500;
+      color: #6a6a6a;
+      background: #f9f9f9;
+    }
+    .ant-table-tbody > tr > td {
+      font-size: 14px;
+      font-family: PingFang SC;
+      font-weight: normal;
+      color: #1b1b1b;
+    }
+    .ant-modal-content {
+      border-radius: 8px !important;
+    }
+    .ant-modal-footer {
+      border: none;
+      .ant-btn {
+        border-radius: 4px;
+      }
+    }
+    .ant-switch{
+      margin: 10px 0 4px;
+    }
+  }
+
+  .detailsTitle {
+    font-size: 16px;
+    font-family: Medium;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 1);
+    // margin-bottom: 16px;
+  }
+    .detailsBody{
+      height: 500px;
+      overflow: auto;
+    }
+  .detailsRouteContainer {
+    margin-bottom: 16px;
+
+    .title {
+      color: #9d9d9d;
+      line-height: 22px;
+    }
+
+    .container {
+      color: #1b1b1b;
+      line-height: 22px;
+    }
+    :global {
+      .ant-row {
+        padding: 16px !important;
+        background: #f9f9f9;
+      }
+    }
+    .noPaddingTop {
+      :global {
+        .ant-row {
+          padding-top: 0 !important;
+        }
+      }
+    }    
+  }
+
+  .detailsContainerTitle {
+    color: #1b1b1b;
+    font-family: "PingFang SC";
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 0;
+    position: relative;
+    padding-left: 10px;
+
+    &:before {
+      content: "";
+      display: block;
+      width: 3px;
+      height: 16px;
+      border-radius: 12px;
+      background-color: #f63218;
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+    }
+  }
+  .customTable {
+    :global {
+      .ant-table-expanded-row {
+        background: #ebecee;
+      }
+      .tr.ant-table-expanded-row,
+      tr.ant-table-expanded-row:hover {
+        background: #ebecee;
+      }
+      .ant-form-item {
+        margin-bottom: 0;
+      }
+      .goryrRow{
+        background-color: #EBECEE;
+        .ant-table-row-cell-break-word{
+          color: #9d9d9d ;
+        }
+      }
+    }
+    
+  }
+  .modalFooter {
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    padding: 32px 0;
+    color: #1b1b1b;
+    :global {
+      .ant-input {
+        width: 300px;
+        margin-left: 12px;
+      }
+      .ant-btn {
+        border-radius: 6px;
+      }
+      .ant-btn.disabled, .ant-btn[disabled] {
+        border-radius: 6px;
+        opacity: 0.4;
+        background: #f63218;
+        color: #fff;
+        // font-size: 12px;
+      //   p{
+      //     line-height: 12px;
+      //   }
+      }
+    }
+  }
+  .applyTime {
+    color: #1b1b1b;
+    margin-bottom: 16px;
+    padding-left: 10px;
+    span:first-of-type {
+      color: #9d9d9d;
+      margin-right: 16px;
+    }
+  }
+  .alertDom {
+    padding: 8px 0;
+    font-family: "PingFang SC";
+    font-size: 14px;
+    .warningDelivery {
+      color: #c99227;
+    }
+    .myDelivery {
+      color: #1869f5;
+      cursor: pointer;
+    }
+    :global {
+      .ant-alert {
+        border-radius: 8px;
+      }
+    }
+  }
+  .formList{
+    display: flex;
+    flex-wrap: wrap;
+    .formItem{
+      padding: 0 10px;
+      width: 50%; 
+    }
+  }
+
+  .secondReqId {
+    width: calc(100% - 56px);
+    :global {
+      .ant-form-explain {
+        padding-left: 12px;
+      }
+    }
+  }
+}
+
+.positionTagSelect {
+  :global {
+    .ant-select-selection__rendered {
+        display: flex;
+
+        >ul {
+            display: flex;
+            flex-wrap: nowrap;
+            width: 100%;
+        }
+    }
+
+    .ant-select-selection--multiple .ant-select-selection__choice__content {
+        overflow: visible;
+    }
+
+    .ant-select-selection--multiple .ant-select-selection__choice__disabled {
+        padding: 0 4px;
+    }
+  }
+}
+
+.more {
+    :global {
+        .ant-select-selection__choice.ant-select-selection__choice__disabled:nth-last-child(2) {
+            flex-shrink: 0;
+        }
+    }
+}
+
+:global {
+  .ant-modal-content{
+    border-radius:8px !important ;
+  }
+}
+
+.tag {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}

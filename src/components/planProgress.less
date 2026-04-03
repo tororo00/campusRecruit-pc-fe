@@ -1,0 +1,58 @@
+.progressBox {
+    padding: 0.25rem 0.536rem; // 28px 60px
+    height: 1.107rem; // 124px
+    display: flex;
+    align-items: center;
+    .line {
+        flex: 1 1 auto;
+        height: 0;
+        border-bottom: 1px solid rgba(255,255,255,.2); // 1px
+        &.red {
+            // border-color: rgba(255,255,255,1);
+        }
+    }
+    .item {
+        height: 1.107rem; // 124px
+        flex: 0 0 auto;
+        padding-top: .5rem;
+        position: relative;
+        font-family: PingFang-SC;
+        color: rgba(255,255,255,1);
+        .title,
+        .time {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 0.127rem; // 12px
+            width: max-content;
+        }
+        &:first-of-type {
+            .title,
+            .time {
+                transform: unset;
+                left: 0;
+                right: unset;
+            }
+        }
+        &:last-of-type {
+            .title,
+            .time {
+                transform: unset;
+                left: unset;
+                right: 0;
+            }
+        }
+        .title {
+            top: 0.25rem; // 28px
+            font-size: 0.127rem; // 12px
+            font-weight: 600;
+        }
+        .time {
+            bottom: 0.25rem; // 28px
+            font-family: "PingFang SC";
+            font-size: 0.09rem; // 9px
+            font-weight: 400;
+            line-height: 0.205rem; // 23px
+        }
+    }
+}

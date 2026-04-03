@@ -1,0 +1,78 @@
+.selectsContainer{
+    position: absolute;
+    top: 48px;
+    background: #fff;
+    width: 100%;
+    left: 0;
+    font-family: PingFang-SC-Regular;
+    font-size: 14px;
+    color: rgba(56,56,56,1);
+    min-height: 80px;
+    max-height: 225px;
+    overflow: auto;
+    .active{
+        background: #F9F9F9;
+        color:#D52B27;
+    }
+    .active:after{
+        content:'';
+        width: 2px;
+        height: 100%;
+        background:#D52B27;
+        position: absolute;
+        left: 0;
+        top: 0;
+    }
+    .projectContainer{
+        display: flex;
+        flex-direction: row;
+        max-height: 225px;
+        >div:nth-child(1){
+            flex:1;
+            overflow-y: auto;
+        }
+        >div:nth-child(2){
+            flex:1;
+            overflow-y: auto;
+            background: #F9F9F9;
+            >div{
+                font-family: PingFang-SC-Regular;
+                font-size: 14px;
+                color: rgba(56,56,56,1);
+                padding:14px 0 13px 30px;
+            }
+        }
+    }
+    .singleContainer{
+        >div{
+            padding:14px 0 13px 30px;
+            position: relative;
+        }
+    }
+    .gridContainer{
+        display: flex;
+        padding: 15px 0 0 20px;
+        flex-wrap: wrap;
+        >div{
+            min-width: 100px;
+            height: 30px;
+            border: 1px solid rgba(238,238,238,1);
+            border-radius: 4px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: PingFang-SC-Regular;
+            font-size: 14px;
+            color: rgba(56,56,56,1);
+            margin-right: 15px;
+        }
+        .activeGrid{
+            background: rgba(255,244,243,1);
+            color: rgba(212,42,39,1);
+            border:none;
+        }
+    
+    }
+}
+

@@ -1,0 +1,40 @@
+.root {
+    :global {
+        .ant-select-selection__rendered {
+            display: flex;
+
+            >ul {
+                display: flex;
+                width: 100%;
+                overflow: hidden;
+            }
+        }
+
+        .ant-select-selection--multiple .ant-select-selection__choice__content {
+            overflow: visible;
+        }
+
+        .ant-select-selection--multiple .ant-select-selection__choice__disabled {
+            padding: 0 4px;
+        }
+
+        .ant-select-search.ant-select-search--inline {
+            width: 0;
+        }
+    }
+}
+
+.more {
+    :global {
+        .ant-select-selection__choice.ant-select-selection__choice__disabled:nth-last-child(2) {
+            flex-shrink: 0;
+        }
+    }
+}
+
+.tag {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}

@@ -1,0 +1,60 @@
+.interviewRoot {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 15px;
+  width: max-content;
+  padding-top: 2px;
+
+  .collect {
+    color: #ea1d1d;
+    cursor: pointer;
+    text-align: center;
+  }
+
+  .nodesCtn {
+    display: flex;
+    font-size: 13px;
+    justify-content: center;
+
+    .nodeRoot {
+      width: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      .nodeStatus {
+        color: #909090;
+        margin-top: 3px;
+        width: max-content;
+      }
+      .ongongNodeStatus {
+        color: #000000;
+        margin-top: 3px;
+        width: max-content;
+      }
+      .intervewDateSelect{
+        color: #1e80ff;
+        cursor: pointer;
+        width: max-content;
+        margin-top: 3px;
+      }
+    }
+  }
+  .statusDescRoot{
+    color: #696969;
+    background: #f7f7f7;
+    padding: 5px 15px;
+    display: inline-block;
+    margin-top: 9px;
+  }
+
+  .line {
+    height: 17px;
+    width: 22px;
+    border-bottom: 1px dotted rgba(226, 226, 226, 1);
+    border-color: rgba(234, 28, 28, 1);
+    margin: 0 5px;
+    // transform: translateY(-23px);
+  }
+}

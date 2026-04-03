@@ -1,0 +1,107 @@
+.positionDetail {
+    margin-left: 0.04rem;
+    display: inline-block;
+    color: #1869f5;
+    cursor: pointer;
+    margin-top: 6px;
+  }
+  
+  .warnModal {
+    :global {
+      .ant-modal {
+        width: 760px !important;
+        top: 60px;
+      }
+      .ant-modal-body {
+        padding: 20px 20px 0;
+      }
+  
+      .ant-modal-close {
+        top: 4px;
+      }
+  
+      .ant-table-thead > tr > th {
+        font-size: 14px;
+        font-family: PingFang SC;
+        font-weight: 500;
+        color: #6a6a6a;
+        background: #f9f9f9;
+      }
+      .ant-table-tbody > tr > td {
+        font-size: 14px;
+        font-family: PingFang SC;
+        font-weight: normal;
+        color: #1b1b1b;
+      }
+      .ant-modal-content {
+        border-radius: 8px !important;
+        max-height: 90vh;
+        overflow-y: scroll;
+      }
+      .ant-modal-footer {
+        border: none;
+        .ant-btn {
+          border-radius: 4px;
+        }
+      }
+      .ant-switch{
+        margin: 10px 0 4px;
+      }
+    }
+  }
+  
+  .positionTop{
+    background: #fff;
+    padding: .25rem .2rem .05rem;
+    margin-bottom: .05rem;
+    >p:nth-child(1){
+      font-family: PingFangSC-Medium;
+      font-size: .16rem;
+      color: rgba(0,0,0,1);
+      margin-bottom: 0;
+      font-weight: 600;
+    }
+    >p:nth-child(2){
+      font-family: PingFang-SC-Regular;
+      font-size: .12rem;
+      color: rgba(177,177,177,1);
+      margin-top: .05rem;
+      margin-bottom: 0;
+    }
+    >div{
+      display: flex;
+      flex-wrap: wrap;
+      >div{
+        background: rgba(243,243,243,1);
+        border-radius: .04rem;
+        font-family: PingFang-SC-Regular;
+        font-size: .12rem;
+        color: rgba(56,56,56,1);
+        margin-right: .05rem;
+        margin-bottom: .05rem;
+        padding: 0.03rem 0.05rem;
+      }
+    }
+    >p:nth-child(4){
+      font-family: PingFangSC-Regular;
+      font-size: .12rem;
+      color: rgba(56,56,56,1);
+      margin-bottom: .03rem;
+    }
+  }
+  
+  .content{
+    background: #fff;
+    padding: 12px .2rem;
+    .contentTitle{
+      font-family: PingFangSC-Medium;
+      font-size: .16rem;
+      color: rgba(0,0,0,1);
+      display: flex;
+      align-items: center;
+      margin-bottom: .05rem;
+      >img{
+        margin-right: .1rem;
+      }
+    }
+  }

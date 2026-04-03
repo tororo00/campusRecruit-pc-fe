@@ -1,0 +1,127 @@
+.intentionModalWrap {
+	padding: 16px 0;
+	.headerWrap {
+		font-size: 14px;
+		font-family: PingFang SC;
+		font-weight: normal;
+		color: #C99227;
+		border-radius: 4px;
+		border: 1px solid var(--sys-State-Warning300, #FDE2AD);
+		background: var(--sys-State-Warning100, #FFF8EA);
+		padding: 8px 12px;
+		margin: 0px 35px 12px 32px;
+	}
+	.contentWrap {
+		max-height: 238px;
+		overflow: auto;
+		padding: 0 22px;
+		.optionWrap {
+			display: inline-block;
+			background: rgba(255, 255, 255, 1);
+			border: 1px solid rgba(0, 0, 0, 0.08);
+			border-radius: 6px;
+			font-size: 14px;
+			font-family: PingFang SC;
+			font-weight: 500;
+			color: rgba(27, 27, 27, 1);
+			padding: 18px 10px;
+			cursor: pointer;
+			user-select: none;
+			margin:10px;
+			min-width: 224px;
+			text-align: center;
+		}
+		.optionActiveWrap {
+			border: 1px solid rgba(246, 50, 24, 1);
+			color: rgba(246, 50, 24, 1);
+			box-shadow: 2px 2px 8px 0 rgba(60, 9, 9, 0.1);
+			position: relative;
+			&::before {
+				content: "";
+				width: 0;
+				height: 0;
+				border-left: 16px solid transparent; /* 三角形的左侧边 */
+				border-bottom: 16px solid rgba(246, 50, 24, 1); /* 三角形的底边 */
+				position: absolute;
+				right: 4px;
+				bottom: 4px;
+			}
+			&::after {
+				content: "";
+				width: 6px;
+				height: 4px;
+				border: 1.5px solid #fff;
+				border-right: none;
+				border-top: none;
+				transform: rotate(-45deg);
+				position: absolute;
+				right: 6px;
+				bottom: 8px;
+			}
+		}
+		.optionDisableWrap {
+			background: rgba(249, 249, 249, 1);
+			border: 1px solid rgba(0, 0, 0, 0.08);
+			color: rgba(206,206,206,1);
+			cursor: no-drop;
+		}
+	}
+	.headerStatusWrap {
+		padding: 0 32px;
+		text-align: center;
+		margin-top: 30px;
+		img {
+			width: 81px;
+		}
+		.titleWrap {
+			font-size: 16px;
+			font-family: PingFang SC;
+			font-weight: 600;
+			color: rgba(27, 27, 27, 1);
+			padding: 15px 0;
+		}
+		.subTitleWrap {
+			font-size: 12px;
+			font-family: PingFang SC;
+			font-weight: normal;
+			color: rgba(106, 106, 106, 1);
+			text-align: left;
+			padding-bottom: 15px;
+			text-align: center;
+		}
+	}
+  .contentStatusWrap {
+		margin: 0 32px;
+    padding: 8px 16px;
+    background: rgba(249, 249, 249, 1);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    border-radius: 6px;
+    .contentLabelWrap {
+      display: flex;
+      align-items: center;
+      padding: 8px 0;
+      font-size: 14px;
+      font-family: PingFang SC;
+      font-weight: 500;
+      color: rgba(27, 27, 27, 1);
+      span {
+        width: 120px;
+        font-weight: normal;
+        color: rgba(106, 106, 106, 1);
+      }
+    }
+  }
+  .titleIcon{
+	background: #fbb732;
+	color: white;
+	border-radius: 50%;
+	font-size: 20px;
+	margin-right: 4px;
+	position: relative;
+    top: 2px;
+  }
+}
+.giveupBt{
+	float: left;
+    margin-left: 16px;
+}

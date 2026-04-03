@@ -1,0 +1,244 @@
+@import "~antd/es/icon/style/index.less";
+@import "~antd/es/notification/style/index.less";
+@import "~antd-mobile/es/list/style/index.less";
+
+html, body, :global(#root) {
+  height: 100%;
+  font-family: 'PingFangSC';
+  background: #fff;
+}
+li {
+  list-style: none;
+}
+
+/*定义滚动条高宽及背景 高宽分别对应横竖滚动条的尺寸*/
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  border: none;
+  background: none;
+}
+
+/*定义滚动条轨道 内阴影+圆角*/
+::-webkit-scrollbar-track {
+  border-radius: 3px;
+  border: none;
+  background: none;
+}
+
+/*定义滑块 内阴影+圆角*/
+::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  border: none;
+  background: #b2b2b2;
+}
+
+p {
+  margin-bottom: 0;
+}
+
+a:hover {
+  color: @primary-color
+}
+
+// 招聘职位页
+.thirdMenu {
+  display: flex;
+  align-items: center;
+  span {
+      flex: 0 0 auto;
+      position: relative;
+      &::after {
+          position: absolute;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          height: 2px;
+          background: #EA1C1C;
+          content: '';
+          opacity: 0;
+      }
+  }
+  i {
+      flex: 1 1 auto;
+      text-align: right;
+      margin-right: 0!important;
+  }
+}
+
+.ant-menu-item-selected {
+  .thirdMenu span::after {
+      opacity: 1;
+  } 
+}
+
+// 锚点全局样式
+:global {
+  .ant-anchor-wrapper {
+      margin-left: 0;
+      flex: 0 0 auto;
+      width: 100%;
+      // padding-left: (100% - 1366px)/2 + 139px
+      padding: 0 calc(50% - 683px);
+      background: #fff;
+      border-bottom: 2px solid rgba(226,226,226,1);
+      height: 68px;
+      font-family: PingFangSC;
+      font-size: 15px;
+      color: rgba(153,153,153,1);
+      .ant-anchor {
+          display: flex;
+          width: 100%;
+          justify-content: space-between;
+      }
+      .ant-anchor-link {
+        a {
+          width: max-content;
+        }
+      }
+  }
+  .ant-anchor {
+      padding-left: 0;
+  }
+  .ant-anchor-ink {
+      display: none;
+  }
+  .ant-anchor-link-title {
+    color: rgba(153,153,153,1);
+  }
+  .ant-anchor-link {
+      height: 66px;
+      line-height: 66px;
+      // text-align: center;
+      flex: 0 0 auto;
+      padding: 0;
+      &:hover {
+          .ant-anchor-link-title  {
+            color: #000;
+          }
+      }
+  }
+  .ant-anchor-link-active > .ant-anchor-link-title {
+    color: #000;
+  }
+}
+
+// 自定义锚点选中样式
+.anchorActiveContent {
+  position: absolute;
+  height: 2px;
+  transition: all 100ms ease-in-out;
+  top: 66px;
+  background: rgba(234,28,28,1);
+}
+.anchorBox {
+  position: fixed;
+  left: 0;
+  top: 45px;
+  width: 100%;
+  z-index: 60;
+  transition: all 100ms ease-in-out;
+  &.hideHead {
+    top: 0;
+  }
+}
+
+// tabs自定义
+.customTabPage {
+  :global {
+    .ant-tabs-nav {
+      min-width: 900px;
+      padding: 0 calc(50% - 683px);
+      display: flex;
+      width: 100%;
+      box-sizing: border-box;
+      margin: 0 auto;
+      align-items: center;
+      position: fixed!important;
+      top: 45px;
+      left: 0;
+      background: #fff;
+      z-index: 25;
+      transition: all 100ms ease-in-out;
+      &::after {
+        width: 100%;
+        height: 2px;
+        display: block;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        background: rgba(226,226,226,1);
+      }
+      &.hideHead {
+        top: 0;
+      }
+      > div {
+          flex: 1 1 auto;
+          text-align: center;
+      }
+    }
+    .ant-tabs-tab {
+      padding: 0;
+      height: 68px;
+      line-height: 68px;
+      width: max-content;
+      cursor: pointer;
+      color: rgba(153,153,153,1);
+      font-size: 15px;
+    }
+    .ant-tabs-tab-active {
+      color: @primary-color;
+    }
+    .bar-animated {
+      transition: width .2s cubic-bezier(.645,.045,.355,1),left .3s cubic-bezier(.645,.045,.355,1),-webkit-transform .3s cubic-bezier(.645,.045,.355,1);
+      transition: transform .3s cubic-bezier(.645,.045,.355,1),width .2s cubic-bezier(.645,.045,.355,1),left .3s cubic-bezier(.645,.045,.355,1);
+      position: absolute;
+      bottom: 1px;
+      left: 0;
+      z-index: 10;
+      height: 2px;
+      width: 0px;
+      background-color: @primary-color;
+    }
+  }
+}
+
+// 自定义modal close-icon
+:global {
+  .ant-modal-content {
+    border-radius: 0;
+  }
+  .ant-modal-close-x {
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+  }
+
+  .ant-btn {
+    border-radius: 0;
+  }
+}
+
+.headContainer {
+  :global {
+      .ant-dropdown-link {
+          color: #fff;
+      }
+  }
+}
+
+.ant-affix {
+  transition: all 100ms ease-in-out;
+}
+
+.homeModalBox {
+  :global {
+    .ant-modal-header {
+      display: none;
+    }
+  }
+}
+.errorTip {
+  display: block!important;  
+}

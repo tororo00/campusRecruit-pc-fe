@@ -1,0 +1,56 @@
+.right {
+    flex: 0 0 auto;
+    margin-bottom: 0;
+    &::after {
+        display: block;
+        clear: both;
+        content: '';
+        height: 0;
+        width: 100%;
+    }
+    li {
+        position: relative;
+        float: left;
+        margin-left: 32px;
+        > img {
+            cursor: pointer;
+            &:first-child {
+                width: 20px;
+            }
+        }
+        &:hover {
+            .shareInfo {
+                display: block;
+            }
+        }
+        .shareInfo {
+            position: absolute;
+            display: none;
+            left: 50%;
+            width: 140px;
+            height: 169px;
+            transform: translateX(-50%);
+            z-index: 200;
+            padding: 10px;
+            border-radius: 2px;
+            background-image: url('../assets/img/shareBg.png');
+            background-repeat: no-repeat;    
+            background-position: 0 0;    
+            bottom: 11px;
+            p {
+                margin-top: 4px;
+                line-height: 17px;
+                font-size: 12px;
+                font-family: PingFang-SC;
+                font-weight: 500;
+                color: rgba(0,0,0,1);
+                text-align: center;
+            }
+            img {
+                width: 100px;
+                margin-left: 10px;
+                margin-top: 10px;
+            }
+        }
+    }
+}

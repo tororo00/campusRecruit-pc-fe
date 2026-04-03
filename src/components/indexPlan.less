@@ -1,0 +1,262 @@
+.holderBox {
+    height: 6.3rem;
+    position: relative;
+    &:nth-child(5) {
+        .hiddenJoyBox img{
+            width: 2.5rem; // 280px
+            height: 2.5rem; // 280px
+            transform: translateY(0.328rem); // 40px
+        }
+        .joyBox img{
+            width: 2.232rem; // 250px
+            height: 2.232rem; // 250px
+            transform: translateY(0.328rem); // 40px
+        }
+    }
+    &:nth-child(2) {
+        :global {
+            .ant-btn {
+                &:hover {
+                    color: rgba(255, 112, 29, 1) !important;
+                }
+            }
+        }
+    }
+    &:nth-child(3) {
+        .contentBox {
+            > img {
+                height: .3rem;
+                margin-top: 0.654rem; // 62px
+            }
+        }
+        :global {
+            .ant-btn {
+                &:hover {
+                    color: #f22 !important;
+                }
+            }
+        }
+    }
+    &:nth-child(4) {
+        .contentBox {
+            > img {
+                height: .3rem;
+                margin-top: 0.654rem; // 62px
+            }
+        }
+        :global {
+            .ant-btn {
+                &:hover {
+                    color: #2c8de0 !important;
+                }
+            }
+        }
+    }
+    &:nth-child(1){
+        :global {
+            .ant-btn {
+                color: #1b1b1b !important;
+                border-color: #1b1b1b !important;
+            }
+        }
+    }
+    &:hover {
+        &:nth-child(5) {
+            .joyBox {
+                > img {
+                    width: 4.1rem; // 400px
+                    height: 4.1rem; // 400px
+                    transform: translateY(0rem); // 40px
+                }
+            }
+            :global {
+                .ant-btn {
+                    &:hover {
+                        color: rgba(15, 173, 251, 1) !important;
+                    }
+                }
+            }
+        }
+        .joyBox {
+            > img {
+                width: 3.725rem; // 350px
+                height: 3.725rem; // 350px
+            }
+        }
+    }
+}
+.container {
+    background: inherit;
+    width: 100%;
+    height: 6.3rem;
+    box-sizing: border-box;
+    text-align: center;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 0 0.304rem; // 34px
+    overflow: hidden;
+    transition: height 100ms, padding 100ms;
+    .contentBox {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        > img {
+            max-width: .6rem;
+            margin-top: 0.554rem; // 62px
+            height: auto;
+            height: .4rem;
+            transform: scale(1);
+        }
+    }
+    .hiddenTitle{
+        width: 0.304rem;
+        margin-top: 0.125rem; // 14px
+        text-align: center;
+        font-size: 0.304rem; // 34px
+        line-height: 0.357rem; // 40px
+        font-family: PingFang SC;
+        font-weight: 600;
+        font-style: Semilbold;
+    }
+    .title {
+        margin-top: 0.125rem; // 14px
+        line-height: 0.357rem; // 40px
+        font-size: 0.304rem; // 34px
+        overflow: hidden;
+        font-family: PingFang-SC;
+        font-weight: bold;
+        transition: all 100ms;
+    }
+    .content {
+        line-height: 0.205rem; // 23px
+        margin-top: 0.268rem; // 30px
+        font-size: 0.107rem; // 12px
+        font-family: PingFang-SC;
+        font-weight: 500;
+        text-align: left;
+    }
+    .planBtnBox {
+        margin-top: 0.223rem; // 25px
+        transition: all 100ms;
+        display: none;
+        :global {
+            .ant-btn {
+                // width: 1rem;
+                height: .28rem;
+                background-color: transparent;
+                border-radius: 0;
+                padding: 0px 15px; // 0px 15px
+                font-size: 0.107rem; // 12px
+                line-height: 0.125rem; // 14px
+                text-align: center;
+                z-index: 100;
+                border: 1px solid #FFF; // 1px
+                color: #FFF;
+                &:nth-child(1){
+                    margin-right: 0.143rem; // 16px
+                }
+                &:nth-child(2){
+                    margin-right: 0.143rem; // 16px
+                }
+                &:hover {
+                    opacity: .86;
+                    border-color: transparent;
+                    background-color: #fff;
+                }
+            }
+        }
+    }
+    .time {
+        line-height: .16rem;
+        margin-top: 0.268rem; // 30px
+        font-size: 0.107rem; // 12px
+        font-family: PingFang-SC;
+        opacity: .8;
+        transition: all 100ms;
+    }
+    .joyBox {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        overflow: hidden;
+        transition: all 100ms;
+        > img {
+            transition: height 100ms;
+            width: 2rem; // 196px
+            height: 1.9rem; // 189px
+            transform: translateY(0.188rem); // 40px
+        }
+    }
+    .hiddenJoyBox{
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        overflow: hidden;
+        transition: all 100ms;
+        > img {
+            transition: height 100ms;
+            width: 2.233rem; // 250.106px
+            height: 2.153rem; // 241.109px
+            transform: translateY(0.188rem); // 40px
+        }
+    }
+    .hiddenBox{
+      display: none;
+    }
+
+    &:hover {
+        .hoverBox {
+            height: 1.107rem; // 124px
+        }
+        .title {
+            font-size: .34rem; // 42px
+            line-height: 0.446rem; // 50px
+            margin-top: 0.125rem; // 14px
+        }
+        .content {
+            margin-top: 0.161rem; // 18px
+            padding: 0 0.286rem; // 32px
+            text-align: center;
+        }
+        .planBtnBox {
+            display: block;
+        }
+        .time {
+            height: 0;
+            overflow: hidden;
+        }
+    }
+}
+
+.hoverdefault {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    transition: height 100ms;
+    background: rgba(0,0,0,0.4);
+}
+
+.hoverBox {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    transition: height 100ms;
+    background: rgba(0,0,0,0.4);
+    > div img {
+        position: absolute;
+        top: -20px;
+        height: 3.1rem;
+        left: 50%;
+        transform: translateX(-50%);
+        filter: blur(30px); // 30px
+    }
+}

@@ -1,0 +1,281 @@
+.staffWrap {
+	width: 100%;
+	background-color: rgba(244, 245, 245, 1);
+	padding-bottom: 50px;
+	.staffImg {
+		width: calc(100vw - 6px);
+		margin-left: calc(686px - 50vw);
+	}
+	@media screen and (max-width: 1366px) {
+		.staffImg {
+			width: 100%;
+			margin-left: 0;
+		}
+	}
+	.titleWrap{
+		width: 100%;
+		text-align: center;
+		font-size: 38px;
+		color: #000000;
+		font-weight: bold;
+		padding-top: 52px;
+		padding-left: 260px;
+		padding-right: 150px;
+		text-align: left;
+	}
+	.staffContent {
+		width: 1200px;
+		margin: 0 auto;
+		display: flex;
+		// padding-left: 122px;
+		// padding-top: 48px;
+		.menuWrap {
+			width: 122px;
+			height: 670px;
+			padding: 72px 0;
+			position: fixed;
+			top: 180px;
+			z-index: 99;
+			.btnNext,
+			.btnPre {
+				width: 40px;
+				height: 40px;
+				position: absolute;
+				left: 50%;
+				transform: translateX(-50%) rotate(90deg);
+				cursor: pointer;
+				user-select: none;
+				z-index: 99;
+				svg {
+					width: 100%;
+					height: 100%;
+					&:hover path {
+						fill: #d5372c;
+					}
+				}
+			}
+			.btnNext {
+				bottom: 0;
+			}
+			.btnPre {
+				top: 0;
+			}
+			.menuItem {
+				height: 524px;
+				user-select: none;
+				width: 120px!important;
+				.menuItemContent {
+					display: inline-block;
+					width: 100%;
+					text-align: center;
+					& + .menuItemContent {
+						margin-top: 32px;
+					}
+					img {
+						width: 100px;
+						margin: 0 auto;
+						cursor: pointer;
+					}
+					.activeMenuImg {
+						box-sizing: border-box;
+						width: 100%;
+						border: 2px solid rgba(0, 131, 255, 1);
+						border-radius: 13px;
+					}
+					.normalMenuImg {
+						width: 100px;
+						margin: 0 auto;
+					}
+				}
+			}
+			// flex-shrink: 0;
+		}
+		.menuMinWrap{
+			height: 466px;
+			top: 100px;
+			overflow: hidden;
+		}
+		.menuCarouselWrap{
+			position: relative;
+			width: 100%;
+			height: 100%;
+			overflow: hidden;
+		}
+		.contentWrap {
+			width: 100%;
+			flex: 1;
+			padding: 52px 0 0 176px;
+			&>div + div{
+				margin-top: 72px;
+			}
+			.quotes{
+				width: 58px;
+				position: absolute;
+				top: -28px;
+				left: 90px;
+			}
+			.storyWrap {
+				width: 100%;
+				position: relative;
+				display: flex;
+				flex-wrap: nowrap;
+				.storyImgWrap {
+					width: 536px;
+					position: relative;
+					img {
+						width: 100%;
+						border-radius: 71px 67px 0 83px;
+					}
+				}
+				.storyMessageWrap {
+					width: 569px;
+					position: relative;
+					transform: translateX(-80px);
+					.storyMessageTitle {
+						position: relative;
+						z-index: 1;
+						padding-left: 127px;
+						font-size: 28px;
+						font-weight: bold;
+						color: rgba(0, 0, 0, 1);
+						// &::after {
+						// 	content: ''; /* 伪元素内容为空 */
+						// 	position: absolute; /* 相对于 .custom-underline 的定位 */
+						// 	bottom: -2px; /* 控制下划线距离文字底部的距离 */
+						// 	left: 0; /* 控制下划线在文字左侧的位置 */
+						// 	width: 100%; /* 下划线宽度与文字一致 */
+						// 	height: 12px; /* 下划线高度 */
+						// 	background-color: rgba(70,135,247,0.6); /* 下划线颜色 */
+						// }
+					}
+					.storyMessageTitleLine {
+						padding-left: 127px;
+						font-size: 28px;
+						font-weight: bold;
+						// color: rgba(0,0,0,1);
+						font-family: JingDongLangZhengTi;
+						text-decoration: underline;
+						text-decoration-color: rgba(70, 135, 247, 0.6);
+						text-decoration-thickness: 12px;
+						color: rgba(0, 0, 0, 0);
+						position: absolute;
+						top: -12px;
+						z-index: 0;
+					}
+					.storyMessageContent {
+						padding: 24px 32px;
+						background: rgba(255, 255, 255, 1);
+						box-shadow: 0 4px 6px 0 rgba(20, 68, 95, 0.1);
+						border-radius: 24px 12px 12px 0;
+						margin-top: 45px;
+						position: relative;
+						.storyMessageTitle {
+							font-size: 24px;
+							font-weight: 600;
+							color: rgba(27, 27, 27, 1);
+							text-align: right;
+						}
+						.storyMessageSubTitle {
+							font-size: 14px;
+							font-weight: normal;
+							color: rgba(106, 106, 106, 1);
+							text-align: right;
+							padding: 12px 0;
+						}
+						.storyMessageDescribe {
+							font-size: 16px;
+							font-weight: 500;
+							color: rgba(106, 106, 106, 1);
+						}
+					}
+				}
+			}
+			.storyDWrap {
+				width: 100%;
+				position: relative;
+				margin-top: 72px;
+				display: flex;
+				flex-wrap: nowrap;
+				.quotes{
+					left: 132px;
+				}
+				.storyImgWrap {
+					width: 536px;
+					position: relative;
+					z-index: 0;
+					transform: translateX(-80px);
+					img {
+						width: 100%;
+						border-radius: 70px 0 70px 0;
+					}
+				}
+				.storyMessageWrap {
+					width: 569px;
+					position: relative;
+					z-index: 1;
+					// position: absolute;
+					// left: 457px;
+					// top: 0;
+					position: relative;
+					z-index: 1;
+					.storyMessageTitle {
+						position: relative;
+						z-index: 1;
+						padding-right: 127px;
+						font-size: 28px;
+						font-weight: bold;
+						color: rgba(0, 0, 0, 1);
+						// &::after {
+						// 	content: ''; /* 伪元素内容为空 */
+						// 	position: absolute; /* 相对于 .custom-underline 的定位 */
+						// 	bottom: -2px; /* 控制下划线距离文字底部的距离 */
+						// 	left: 0; /* 控制下划线在文字左侧的位置 */
+						// 	width: 100%; /* 下划线宽度与文字一致 */
+						// 	height: 12px; /* 下划线高度 */
+						// 	background-color: rgba(70,135,247,0.6); /* 下划线颜色 */
+						// }
+					}
+					.storyMessageTitleLine {
+						padding-right: 127px;
+						font-size: 28px;
+						font-weight: bold;
+						// color: rgba(0,0,0,1);
+						text-decoration: underline;
+						text-decoration-color: rgba(70, 135, 247, 0.6);
+						text-decoration-thickness: 12px;
+						color: rgba(0, 0, 0, 0);
+						position: absolute;
+						top: -12px;
+						z-index: 0;
+					}
+					.storyMessageContent {
+						padding: 24px 32px;
+						background: rgba(255, 255, 255, 1);
+						box-shadow: 0 4px 6px 0 rgba(20, 68, 95, 0.1);
+						border-radius: 24px 24px 0 24px;
+						margin-top: 45px;
+						position: relative;
+						.storyMessageTitle {
+							font-size: 24px;
+							font-weight: 600;
+							color: rgba(27, 27, 27, 1);
+							text-align: left;
+						}
+						.storyMessageSubTitle {
+							font-size: 14px;
+							font-weight: normal;
+							color: rgba(106, 106, 106, 1);
+							text-align: left;
+							padding: 12px 0;
+						}
+						.storyMessageDescribe {
+							font-size: 16px;
+							font-weight: 500;
+							color: rgba(106, 106, 106, 1);
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,120 @@
+.uploadFilesModal {
+  //padding: 24px 32px;
+  .cardStencil {
+    height: auto;
+    padding: 12px 24px;
+    background: rgba(248, 248, 248, 1);
+    border: 1px solid rgba(217, 217, 217, 1);
+    border-radius: 8px;
+
+    .text {
+      font-size: 14px;
+      color: rgba(106, 106, 106, 1);
+    }
+
+    .downBtn {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: flex;
+      background: rgba(255, 255, 255, 1);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 6px;
+      padding: 8px 12px;
+      align-items: center;
+      width: auto;
+      margin-right: 16px;
+      cursor: pointer;
+
+      .cardTitle {
+        margin-left: 5px;
+        font-size: 12px;
+        font-family: PingFang HK;
+        font-weight: 500;
+        color: rgba(27, 27, 27, 1);
+      }
+    }
+  }
+
+  .upload_list {
+    margin-top: 8px;
+
+    :global {
+      .ant-upload {
+        width: 100%;
+      }
+    }
+
+    .uploadItem {
+      height: 66px;
+      background: rgba(255, 255, 255, 1);
+      border: 1px dashed rgba(217, 217, 217, 1);
+      border-radius: 8px;
+      padding: 0 24px;
+      position: relative;
+      margin: 8px 0;
+      line-height: 66px;
+      width: 100%;
+      cursor: pointer;
+      background: url("https://img11.360buyimg.com/imagetools/jfs/t1/110792/7/37111/6485/647469f7F6bbe2668/b6454b615a00c88e.png") no-repeat 50% 50%;
+      background-size: 72px 72px;
+      background-position: bottom -16px right 16px;
+
+      .title {
+        color: rgba(157, 157, 157, 1);
+      }
+    }
+
+    .uploadItem:hover {
+      border: 1px solid rgba(234, 28, 28, 1);
+      box-shadow: 2px 2px 8px 0 rgba(78, 27, 27, 0.2);
+      background: url("https://img14.360buyimg.com/imagetools/jfs/t1/140988/13/37078/9559/647469f8F37eb7536/68fd476a3eb67a71.png") no-repeat 50% 50%;
+      background-size: 72px 72px;
+      background-position: bottom -16px right 16px;
+
+      .title {
+        color: rgba(234, 28, 28, 1);
+      }
+    }
+
+    .uploading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      height: 66px;
+      background: rgba(248, 248, 248, 1);
+      border-radius: 8px;
+      padding: 0 24px;
+      position: relative;
+      margin: 10px 0;
+      cursor: pointer;
+
+      .left {
+        display: flex;
+        align-items: center;
+
+        .uploading_title {
+          margin-left: 18px;
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+
+          .text {
+            font-size: 16px;
+            color: rgba(27, 27, 27, 1);
+          }
+        }
+      }
+
+      .remove {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+
+}

@@ -1,0 +1,141 @@
+.wrapper {
+  position: relative;
+  background: #fff;
+  height: calc(100vh - 295px);
+  overflow-y: auto;
+}
+.wrapper :global .ant-pagination {
+  text-align: right;
+}
+.wrapper.showFix {
+  padding-top: 68px;
+}
+.wrapper .contnetWrap {
+  height: calc(100vh - 365px);
+  box-sizing: border-box;
+  padding-top: 20px;
+  overflow: auto;
+}
+.internalWrapper {
+  min-width: 1000px;
+  padding: 0 200px;
+  box-sizing: border-box;
+  overflow: auto;
+}
+.internalWrapper .redColor {
+  color: red;
+  font-size: 19px;
+}
+.internalWrapper .grayColor {
+  color: #666666;
+  font-size: 14px;
+}
+.internalWrapper .titleWrap {
+  padding: 10px 0;
+}
+.internalWrapper .subTitleWrap {
+  font-size: 14px;
+}
+.internalWrapper .subTitleWrap .subTitleGrayText {
+  color: #666666;
+}
+.internalWrapper .subTitleWrap .subTitleRedText {
+  color: red;
+}
+.internalWrapper .codeWrap {
+  padding-top: 30px;
+  padding-bottom: 20px;
+  font-size: 12px;
+}
+.internalWrapper .codeWrap .subTitleBlackText {
+  color: #333333;
+  font-size: 14px;
+  padding-bottom: 10px;
+}
+.internalWrapper .codeWrap .codeContentWrap {
+  display: flex;
+  flex-direction: row;
+}
+.internalWrapper .codeWrap .codeContentWrap .codeFormWrap {
+  width: 550px;
+  margin-top: 10px;
+  border-radius: 5px;
+  padding: 18px;
+  background-color: #FAFAFA;
+}
+.internalWrapper .codeWrap .codeContentWrap .codeFormWrap .jobsWrap {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: relative;
+  box-sizing: border-box;
+  padding-left: 60px;
+  padding-top: 10px;
+}
+.internalWrapper .codeWrap .codeContentWrap .codeFormWrap .jobsWrap .jobsWrapTitle {
+  position: absolute;
+  left: 0;
+}
+.internalWrapper .codeWrap .codeContentWrap .codeImgWrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.internalWrapper .codeWrap .codeContentWrap .codeImgWrap .imgCodeWrap {
+  width: 308px;
+  height: 420px;
+  position: relative;
+}
+.internalWrapper .codeWrap .codeContentWrap .codeImgWrap .imgCodeWrap img {
+  width: 100%;
+}
+.internalWrapper .codeWrap .codeContentWrap .codeImgWrap .imgCodeWrap .mainCode {
+  width: 170px;
+  position: absolute;
+  top: 145px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.internalWrapper .codeWrap .codeContentWrap .codeImgWrap .imgCodeWrap .mainCode .shareLogo {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%);
+}
+.internalWrapper .codeWrap .codeContentWrap .codeImgWrap .imgCodeWrap .codeText {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 50px;
+  text-align: center;
+  font-size: 12px;
+  position: absolute;
+  top: 310px;
+}
+.internalWrapper .codeWrap .codeContentWrap .codeImgWrap .imgCodeWrap .codeText .mainText {
+  color: #111111;
+  background-color: #fff;
+}
+.internalWrapper .codeWrap .codeContentWrap .codeImgWrap .imgCodeWrap .codeText .subText {
+  color: #999999;
+  background-color: #fff;
+}
+.internalWrapper .codeWrap .loadImgWrap {
+  padding-top: 20px;
+  width: 100%;
+  text-align: center;
+}
+.internalWrapper :global .ant-form-item {
+  margin: 0;
+}
+.internalWrapper .formRedColor {
+  color: red;
+  font-size: 12px;
+}
+.internalWrapper .formGrayColor {
+  color: #999999;
+  font-size: 12px;
+  text-align: center;
+}

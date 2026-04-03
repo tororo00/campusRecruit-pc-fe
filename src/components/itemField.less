@@ -1,0 +1,299 @@
+.fieldItem{
+    font-family: PingFang-SC-Medium;
+    font-size: 14px;
+    color: rgba(0,0,0,1);
+    width: 50%;
+    display: inline-block;
+    vertical-align: top;
+    min-height: 87.5px;
+    margin-bottom: 24px;
+    .filedName{
+        margin-bottom: 10px;
+    }
+    .filedValue{
+        width:90%;
+        &.textArea {
+            margin-bottom: 24px;
+        }
+    }
+    :global{
+        .am-list-item .am-input-control input{
+            font-family: PingFang-SC-Medium;
+            font-size: 14px;
+            color: rgba(56,56,56,1);
+        }
+        .ant-form-item-control {
+            line-height: 32px;
+        }
+        .ant-form-item {
+            margin-bottom: 0px;
+        }
+    }
+    .tip,.regTips {
+        line-height: 12px;
+        font-size: 12px;
+        font-family: PingFangSC;
+        font-weight: normal;
+        color: rgba(153,153,153,1);
+        padding: 4px 0 0 4px;
+    }
+   
+    &.addGap {
+        .tipHolder {
+            visibility: hidden;
+        }
+    }
+}
+.fieldItem:nth-last-child(1){
+    border: none!important;
+}
+.selectsContainer{
+    min-height: 46px;
+    background: #fff;
+    :global{
+        .am-list-item{
+            border-bottom: 1px solid rgba(238,238,238,1);
+            font-family: PingFang-SC-Medium;
+            font-size: 14px;
+            color: rgba(56,56,56,1);
+            min-height: 44px;
+        }
+        .am-list-item .am-list-line .am-list-content{
+            width: 100px;
+            padding-left: 5px;
+            font-family: PingFang-SC-Medium;
+            font-size: 14px;
+            color: rgba(56,56,56,1);
+            flex: none;
+        }
+        .am-list-item .am-list-line .am-list-extra{
+            flex:1;
+            text-align: left;
+            font-family: PingFang-SC-Medium;
+            font-size: 14px;
+            color: #B4B4B4;
+        }
+        .am-list-item.am-list-item-middle .am-list-line{
+            display: flex;
+            justify-content: space-between;
+        }
+
+    }
+}
+.selectsContainer:nth-last-child(1){
+    :global{
+        .am-list-item{
+            border: none!important;
+        }
+    }
+}
+.activeSelects{
+    :global{
+        .am-list-item .am-list-line .am-list-extra{
+            color: #383838;
+        }
+    }
+}
+.modal{
+    height: 65%;
+    :global{
+        .am-list-item .am-input-control input{
+            font-size: 15px;
+        }
+        .am-list-item .am-list-line .am-list-content{
+            font-family: PingFang-SC-Medium;
+            font-size: 14px;
+            color: rgba(56,56,56,1);
+        }
+    }
+    .modalContent{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        >div:nth-child(2){
+            flex:1;
+            overflow: auto;
+        }
+    }
+    .topModal{
+        display: flex;
+        justify-content: space-between;
+        >span:nth-child(1){
+            >img{
+                padding: 15px 20px;
+            }
+        }
+      
+        >span:nth-child(2){
+            padding: 10px 20px;
+            color:#DB1726;
+        }
+    }
+    .bottomSearch{
+        padding: 0 20px;
+        :global{
+            .am-list-item.am-list-item-middle .am-list-line{
+                border-bottom: 1px solid #ccc;
+            }
+            .am-list-item.am-input-item{
+                padding-left: 0;
+            }
+        }
+    }
+}
+.textArea{
+    min-height: 50px;
+    :global{
+        .am-textarea-control textarea{
+            font-family: PingFang-SC-Medium;
+            font-size: 14px;
+            color: rgba(56,56,56,1);
+        }
+        .am-textarea-control{
+            padding-top: 0;
+            padding-left: 5px;
+            padding-right: 20px;
+        }
+    }
+}
+.avatarArrowImg{
+    position: absolute;
+    top: calc(50% - 7px);
+    right: 20px;
+}
+.avatarImg{
+    width: 131px;
+    margin-right: 37px;
+}
+.avatarBox {
+    padding-bottom: 10px;
+    .hideInput {
+        min-height: 80px;
+        :global {
+            .ant-form-item-children,
+            input {
+                line-height: 0;
+                font-size: 0;
+                height: 0;
+                margin: 0;
+                padding: 0;
+                border: none;
+            }
+            .ant-form-explain {
+                margin-top: -40px;
+            }
+        }
+    }
+}
+.avatarContainer{
+    display: flex;
+    align-items: center;
+    .noAvatar{
+        width: 131px;
+        height: 184px;
+        border: 1px dotted rgba(226,226,226,1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color:#E2E2E2;
+        font-size: 67px;
+        margin-right: 37px;
+        cursor: pointer;
+    }
+    .uploadBtn{
+        width: 112px;
+        height: 34px;
+        border: 1px solid rgba(51,51,51,1);
+        color: #000000;
+        cursor: pointer;
+        line-height: 34px;
+        text-align: center;
+    }
+    .avaDescr{
+        margin-top: 19px;
+        color:#999999;
+    }
+    .avaHow{
+        color:#13A2EA;
+        margin-top:19px;
+        cursor:pointer;
+    }
+}
+
+.uploadItem{
+    padding: 30px 15px 0 15px;
+    font-family: PingFangSC;
+    font-size: 14px;
+    color: rgba(0,0,0,1);
+    >div:nth-child(1){
+        font-size: 22px;
+        color: rgba(0,0,0,1);
+        margin-bottom: 10px;
+    }
+}
+.uploadItem:not(:nth-last-child(1)){
+    border-bottom: 1px solid #E2E2E2;
+    padding:30px 15px;
+}
+.uploadItem:nth-child(1){
+    padding-top: 0;
+}
+
+.searchSchool{
+    flex:1;
+    width: 100%;
+    :global{
+        .ant-select{
+            flex:1;
+           span:nth-child(2){
+                display: none;
+            }
+        }
+    }
+}
+
+.errorTip {
+    color: @primary-color;
+    display: none;
+    &.show {
+        display: block;
+    }
+}
+.schoolOption{
+    display: flex;
+    justify-content: space-between;
+    span:nth-child(2){
+        color: #999999;
+    }
+}
+
+@width: 32px;
+
+.inputWrap {
+    position: relative;
+
+    :global {
+        .ant-form-explain {
+            margin-top: 2px;
+            font-size: 12px;
+        }
+        .ant-btn-link[disabled] {
+            color: #999999 !important;
+        }
+    }
+
+    .extraIcon {
+        position: absolute;
+        top: 0;
+        right: -@width;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: @width;
+        height: @width;
+    }
+}
+
+.tooltip {
+    z-index: 59 !important;
+}

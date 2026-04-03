@@ -1,0 +1,65 @@
+// 自定义日历头样式
+.customCalendarHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 0.44rem;
+    padding: 0 0.16rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #f0f0f0;
+  
+    .headerLeft {
+      color: #007aff;
+      width: 0.32rem;
+      height: 0.32rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+  
+    .headerCenter {
+      font-size: 0.18rem;
+      font-weight: 500;
+      color: #000000;
+      text-align: center;
+      flex: 1;
+    }
+  
+    .headerRight {
+      width: 0.32rem;
+      height: 0.32rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #007aff;
+      font-size: 0.16rem;
+      cursor: pointer;
+    }
+  }
+  
+  // 日历日期不足60天的样式
+  .calendar-not-enough-days {
+    color: #ccc !important;
+    background-color: #f5f5f5 !important;
+    cursor: not-allowed !important;
+  }
+  
+  // 隐藏日历自带的确认按钮栏
+  .customCalendar {
+      :global {
+        .confirm-panel,
+        .am-calendar-confirm-panel,
+        div[class*="confirm-panel"],
+        .am-calendar-confirm,
+        [class*="confirm-panel"],
+        .am-calendar-footer,
+        [class*="footer"],
+        .am-calendar-operation,
+        [class*="operation"] {
+          display: none !important;
+        }
+      }
+    }
+  
+  

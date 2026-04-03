@@ -1,0 +1,58 @@
+.containerWrap {
+  min-height: calc(100vh - 295px);
+  width: 1086px;
+  margin: 0 auto;
+  color: #6a6a6a;
+  margin-top: 8px;
+  .title {
+    font-size: 18px;
+    font-weight: 600;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    color: #1b1b1b;
+    border-bottom: solid 1px #dcdee0;
+    .text {
+      display: inline-block;
+      margin-right: 15px;
+    }
+  }
+  .listBox {
+    width: 352px;
+    height: 331.3px;
+    border-radius: 8px;
+    position: relative;
+    padding: 35px;
+    margin: 0px 15px 18px 0;
+    display: inline-block;
+    vertical-align: top;
+    background-image: url("https://img12.360buyimg.com/imagetools/jfs/t1/262381/29/27979/770089/67c6c692Fa34607ca/e1370fd936d92d51.png");
+    background-size: 100% auto;
+    .postPosition {
+      border-top: dashed 1px #dcdee0;
+      margin-top: 18px;
+      padding-top: 15px;
+    }
+    .value {
+      color: #1b1b1b;
+    }
+  }
+  .listBox:hover {
+    box-shadow: 0px 6px 16px 0px rgba(0, 0, 0, 0.08),
+      0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 9px 28px 8px rgba(0, 0, 0, 0.05);
+  }
+  .listBox:nth-child(3n) {
+    margin-right: 0;
+  }
+  .label {
+    color: #9d9d9d;
+  }
+  .hasUsed {
+    background-image: url("https://img10.360buyimg.com/imagetools/jfs/t1/266860/18/28188/770442/67c6c6a5F42a9d90b/409d11c4bc365324.png");
+  }
+  .expired {
+    background-image: url("https://img11.360buyimg.com/imagetools/jfs/t1/258624/37/27727/358586/67c6c69cF9a2fa662/e04d3f84340d9d9c.png");
+    .value {
+      color: #6a6a6a;
+    }
+  }
+}

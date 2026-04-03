@@ -1,0 +1,336 @@
+.flexC() {
+  display: flex;
+  align-items: center;
+}
+.dogLogo{
+  width: 200px;
+  height: 200px;
+  position: fixed;
+  top: 160px;
+  z-index: 0;
+  transform: translateX(100%);
+  // transform: translateX(-80%) rotate(-15deg);
+  transition: all 0.5s;
+  animation: slideIn 1s forwards;
+  will-change: transform;
+  img{
+    width: 100%;
+  }
+}
+
+@keyframes slideIn {
+  /* 动画开始时，元素在视图之外 */
+  0% {
+      transform: translate(0%,40%);
+  }
+  /* 动画结束时，元素在视图内 */
+  100% {
+      transform: translate(-72%, 0);
+  }
+}
+.schedule {
+  min-width: 970px;
+  background-color: #fff;
+  position: relative;
+  z-index: 1;
+  :global {
+    .ant-table-thead > tr > th,
+    .ant-table-tbody > tr > td {
+      padding: 15px 16px;
+      border-bottom: solid 1px rgba(232,232,232,0.5);
+      &:last-of-type {
+        text-align: left;
+      }
+      // border: none;
+    }
+    .ant-table-thead > tr > th {
+      font-size: 14px;
+      font-family: PingFang SC;
+      font-weight: 500;
+      color: #6a6a6a;
+      background: #f9f9f9;
+    }
+    .ant-table-tbody > tr > td {
+      font-size: 14px;
+      font-family: PingFang SC;
+      font-weight: normal;
+      // color: #1b1b1b;
+    }
+    .ant-table-tbody > tr{
+      background-color: #fff;
+    }
+    .ant-table-tbody > tr:hover:not(.ant-table-expanded-row):not(.ant-table-row-selected) > td{
+      background-color: rgba(255, 238, 235);
+    }
+    .ant-table-tbody > tr{
+      // background: linear-gradient(to right, rgba(255, 255, 255, 1) 0%, rgb(255, 238, 235) 0%);
+      // background-size: 50% 100%;
+      // transition: background-position 5s ease-in-out;
+
+
+      // background: linear-gradient(to right, white 0%, white 50%, rgb(255, 238, 235) 50%, rgb(255, 238, 235) 100%);
+      //   color: black;
+      //   font-size: 24px;
+      //   background-size: 200% 100%;
+      //   background-position: 0 0;
+      // // transition: background-position 5s ease-in-out;
+      // &:hover {
+      //   background-position: -100% 0;
+      //   transition: background-position 1s cubic-bezier(.07,.8,.75,1);
+
+      // }
+      // td{
+      //   background-color: rgba(0, 0, 0, 0);
+      // }
+    }
+
+    // (255, 238, 235)
+
+    .ant-btn{
+      border-radius: 4px;
+      border-color: #9d9d9d;
+      color: #1B1B1B;
+    }
+    .ant-btn:focus{
+      color: #1B1B1B;
+      border-color: #9d9d9d;
+    }
+    .ant-btn:hover{
+      color: #1B1B1B;
+    }
+    .fontGoryrRow{
+      .ant-table-row-cell-break-word{
+        color: #9d9d9d;
+      }
+    }
+    .rangePicker {
+      .ant-calendar-range-picker-input{
+        width: 90% !important;
+      }
+      .ant-calendar-range-picker-separator{
+        display: none;
+      }
+      .ant-calendar-picker-input input:nth-of-type(2){
+        display: none;
+      }
+    }
+   
+  }
+  .title {
+    line-height: 28px;
+    font-size: 28px;
+    font-family: PingFang SC;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 1);
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    &:first-of-type {
+      margin-top: 0;
+    }
+  }
+  .headerCodeBox {
+    .flexC;
+    justify-content: space-between;
+    // margin-top: 40px;
+    font-size: 18px;
+    font-family: PingFang SC;
+    font-weight: normal;
+    color: rgba(0, 0, 0, 1);
+    // min-width: 1096px;
+  }
+  .codeBox {
+    .flexC;
+    .item {
+      // flex: 0 0 auto;
+      position: relative;
+      cursor: pointer;
+      &:nth-child(2) {
+        margin-left: 40px;
+      }
+      &:nth-child(3) {
+        flex: 1 1 auto;
+        cursor: unset;
+      }
+      &:nth-child(4) {
+        color: rgba(234, 28, 28, 1);
+      }
+      .flexC;
+      > img {
+        &:first-of-type {
+          margin-right: 8px;
+        }
+        &:nth-of-type(2) {
+          position: absolute;
+          left: 0;
+          top: 0;
+          display: none;
+        }
+      }
+      &:hover {
+        > img {
+          &:nth-of-type(2) {
+            display: block;
+          }
+        }
+        .hoverBox {
+          display: block;
+        }
+      }
+    }
+  }
+  .signUp {
+    color: #053ea2;
+    cursor: pointer;
+  }
+  .noSignUp {
+    color: #9d9d9d;
+  }
+  .doubleExperience {
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+
+    .icons {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+  .briefInfo {
+    color: #1b1b1b;
+    font-size: 14px;
+    font-weight: 400;
+  }
+  .alertDom {
+    width: 100%;
+    margin-top: 16px;
+    font-family: "PingFang SC";
+    font-size: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    background: #F8F8F9;
+    border-radius: 8px;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    color: #1B1B1B;
+    img{
+      width: 18px;
+      height: 18px;
+      margin-right: 6px;
+    }
+    .myDelivery{
+      color: #053ea2;
+      cursor: pointer;
+    }
+  }
+  .activity {
+    color: #1B1B1B;
+    display: flex;
+    align-items: center;
+    span {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #1B1B1B;
+      margin-right: 6px;
+    }
+  }
+  .grayActivity {
+    color: #F63218;
+    display: flex;
+    align-items: center;
+    span {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #F63218;
+      margin-right: 6px;
+    }
+  }
+}
+.table {
+  padding-bottom: 53px;
+  margin-top: 18px;
+  background-color: #fff;
+  @color:rgba(0,0,0,0.85);
+  .noActiveTr{
+    .briefInfo,.activity,.grayFont,.grayFontStatus{
+      color: @color;
+      span{
+        background-color: @color;
+      }
+    }
+  }
+  .activeTr{
+    @color:rgba(0,0,0,0.95);
+    .briefInfo,.grayActivity,.grayFont,.grayFontStatus{
+      color: @color;
+      span{
+        background-color: @color;
+      }
+    }
+    // color: rgba(0, 0, 0, 0.70);
+  }
+  .endTr{
+    @color:#9d9d9d;
+    
+    .briefInfo,.activity,.grayActivity,.grayFont,.grayFontStatus{
+      color: @color;
+      span{
+        background-color: @color;
+      }
+    }
+  }
+}
+.hoverBox {
+  position: absolute;
+  top: 48px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(242, 242, 242, 1);
+  box-shadow: 0 10px 14px 0 rgba(227, 227, 227, 0.5);
+  z-index: 30;
+  width: max-content;
+  text-align: center;
+  display: none;
+  p {
+    line-height: 25px;
+    font-size: 18px;
+    font-family: PingFang SC;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 1);
+  }
+  img {
+    width: 108px;
+    margin-top: 8px;
+  }
+  
+}
+.customPicker {
+  top: 210px !important;
+  z-index: 999;
+}
+.grayFont{
+  color: #9d9d9d;
+}
+.grayFontStatus{
+  color: #9d9d9d;
+  display: flex;
+  align-items: center;
+  span {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #9d9d9d;
+    margin-right: 6px;
+  }
+}
+.cursorFont{
+  color: #053ea2;
+  cursor: pointer;
+}

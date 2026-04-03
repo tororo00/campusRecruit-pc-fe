@@ -1,0 +1,51 @@
+{
+  "name": "umi-dva-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "umi dev",
+    "start:dev": "cross-env envConfig=dev umi dev",
+    "build:dev": "cross-env envConfig=dev umi build",
+    "build:saas": "cross-env envConfig=saas umi build",
+    "build:pre": "cross-env envConfig=pre umi build",
+    "build:prod": "cross-env envConfig=prod umi build",
+    "build": "umi build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@jd/ducc-publish-webpack-plugin2": "2.0.12",
+    "@jd/jss-upload-dist-webpack-plugin": "^1.0.6",
+    "antd": "3.26.19",
+    "antd-custom-components": "^0.0.1",
+    "antd-mobile": "^2.3.1",
+    "axios": "^0.21.1",
+    "classnames": "2.5.1",
+    "cross-env": "^7.0.3",
+    "crypto-js": "^4.2.0",
+    "dom-to-image": "^2.6.0",
+    "dva": "2.4.1",
+    "fetch-service-parser": "^0.0.2",
+    "file-saver": "^2.0.5",
+    "lodash": "^4.17.15",
+    "moment": "^2.29.1",
+    "qrcode": "^1.4.4",
+    "rc-form": "^2.4.12",
+    "react-beautiful-dnd": "^6.0.2",
+    "react-router-navigation-prompt": "^1.8.13",
+    "react-svg": "^15.0.4",
+    "swiper": "^6.6.2",
+    "vconsole": "^3.4.0",
+    "video-react": "^0.14.1"
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@babel/preset-env": "^7.22.4",
+    "react": "16.6.3",
+    "react-dom": "16.6.3",
+    "umi": "^2.11.1",
+    "umi-plugin-react": "^1.7.4"
+  }
+}

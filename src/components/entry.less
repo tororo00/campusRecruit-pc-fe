@@ -1,0 +1,52 @@
+.shareInfo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 200;
+    padding: 0 16px;
+    background: #fff;
+    background-image: url('../assets/img/entryBg.png');
+    background-repeat: no-repeat;    
+    background-position: 0 0;    
+    background-size: 100% 100%;
+    top: 40px;
+    width: 153px;
+    height: 176px;
+    font-size: 12px;
+    font-family: PingFangSC;
+    font-weight: normal;
+    color: rgba(0,0,0,0.45);
+    line-height: 17px;
+    p {
+        text-align: center;
+        &:first-of-type {
+            margin-top: 12px;
+        }
+        text-align: center;
+        margin-bottom: 0;
+    }
+    > img {
+        width: 118px;
+        height: auto;
+        margin-top: 6px;
+    }
+    &.left {
+        top: 0;
+        left: 0;
+        // transform: rotate(-90deg);
+        // transform: translateX(100%) rotate(-90deg);
+        transform: translateX(100%);
+    }
+}
+.title {
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 25px;
+    justify-content: center;
+    img {
+        width: 16px;
+        height: auto;
+        margin-right: 7px;
+    }
+}

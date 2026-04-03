@@ -1,0 +1,630 @@
+.flexC() {
+  display: flex;
+  align-items: center;
+}
+.tabContent {
+  padding: 104px 139px 170px;
+  margin: 0 auto;
+  .flexC;
+  > div {
+    flex: 1 1 auto;
+    &:first-child {
+      padding-right: 85px;
+    }
+  }
+  > img {
+    flex: 0 0 auto;
+    width: 424px;
+  }
+  .left {
+    .title {
+      .flexC;
+      font-size: 50px;
+      font-family: JDLANGZHENGTI-B--GBK1;
+      font-weight: 700;
+      color: rgba(0,0,0,1);
+      > img {
+        margin-left: 20px;
+        max-height: 40px;
+      }
+    }
+    p {
+      font-size: 15px;
+      line-height: 26px;
+      font-family: PingFangSC;
+      font-weight: normal;
+      color: rgba(0,0,0,0.8);
+      margin-top: 50px;
+    }
+    button {
+      margin-top: 100px;
+    }
+    :global {
+      .ant-btn-lg {
+        width: 276px;
+        height: 60px;
+        background: rgba(234,28,28,1);
+        border-radius: 2px;
+        &:hover {
+          opacity: .7;
+        }
+      }
+    }
+  }
+  .btnBox{
+    display: flex;
+    :global {
+      .ant-btn-lg {
+        width: 200px;
+        height: 60px;
+      }
+      :nth-child(2){
+        margin-left: 26px;
+        border: 1px solid #F63218;
+        background-color: #fff;
+        color: #F63218;
+      }
+    }
+  }
+  .btnGroup {
+        display: flex;
+
+        :global {
+            .ant-btn-lg {
+                width: 200px;
+                height: 60px;
+            }
+        }
+
+        :nth-child(2) {
+            margin-left: 26px;
+            border: 1px solid rgb(36, 162, 248);
+            background-color: #fff;
+            color: rgb(36, 162, 248);
+        }
+    }
+
+}@media screen and (min-width: 1500px) {
+  .tabContent {
+      padding: 104px 0 170px;
+      .planTGTImg{
+        width: 500px;
+        padding-top: 35px;
+        height: 400px;
+      }
+  }
+}
+
+.section {
+  padding: 89px 139px 170px;
+  margin: 0 auto;
+}@media screen and (min-width: 1500px) {
+  .section {
+      padding: 89px 30px 170px 89px;
+  }
+}
+
+.newSection{
+  padding: 104px 20px 170px;
+  margin: 0 auto;
+}
+
+.headTitle {
+  font-size: 40px;
+  color: #000000;
+  font-weight: 600;
+}
+
+.subTitle {
+  font-size: 12px;
+  color: #000000;
+  margin-bottom: 32px;
+  font-weight: 600;
+}
+
+.project {
+  .projectDesc {
+    display: flex;
+    margin-top: 63px;
+    justify-content: space-around;
+
+    .projectItem {
+      width: 248px;
+      margin-left: 32px;
+      background: #F8F8F8;
+      padding: 40px 40px 60px 40px;
+      cursor: pointer;
+      transform: translateY(0px);
+      transition: all 0.5s ease-in-out;
+      &:first-child {
+        margin-left: 0;
+      }
+    }
+    .projectItemTGT{
+      flex: 1;
+      margin-right: 56px;
+      background: #F8F8F8;
+      padding: 40px 40px 60px 40px;
+      cursor: pointer;
+      transform: translateY(0px);
+      transition: all 0.5s ease-in-out;
+      min-height: 495px;
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+    .projectTitleTGT,
+    .projectTitle,
+    .projectContentTGT,
+    .projectContent,
+    .projectIcon_guide,
+    .projectIcon_grass
+    .projectIcon_target,
+    .projectIcon_speed,
+    .projectIcon_flexible,
+    .projectIcon_train,
+    .projectIcon_passage {
+      transition: all 0.5s ease-in-out;
+    }
+
+    .projectItem:hover {
+      transform: translateY(-16px);
+      background: rgba(234,28,28,1);
+      color: #FFFFFF;
+
+      .projectTitleTGT,
+      .projectTitle,
+      .projectContentTGT,
+      .projectContent {
+        color: #FFFFFF;
+      }
+
+      .projectIcon_guide {
+        background: url("~/assets/img/guidWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_grass {
+        background: url("~/assets/img/grassWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_target {
+        background: url("~/assets/img/targetWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_speed {
+        background: url("~/assets/img/speedWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_flexible {
+        background: url("~/assets/img/flexibleWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_train {
+        background: url("~/assets/img/trainWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_passage {
+        background: url("~/assets/img/passageWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_team {
+        background: url("~/assets/img/teamWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_dream {
+        background: url("~/assets/img/dreamWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_practice {
+        background: url("~/assets/img/practiceWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_industry {
+        background: url("~/assets/img/industryWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+      .projectIcon_young {
+        background: url("~/assets/img/young.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+    }
+    .projectItemTGT:hover {
+      transform: translateY(-16px);
+      background: #E6F2FF;
+      color: #24A2F8;
+
+      .projectTitleTGT,
+      .projectTitle,
+      .projectContentTGT,
+      .projectContent {
+        color: #24A2F8;
+      }
+
+      .projectIcon_guideTGT {
+        background: url("~/assets/img/TGTYEWhite.png") no-repeat center center;
+        background-size:100% 100%;
+        width: 24px;
+        height: 24px;
+      }
+  
+      .projectIcon_grassTGT {
+        background: url("~/assets/img/TGTgrassWhite.png") no-repeat center center;
+        background-size:100% 100%;
+        width: 24px;
+        height: 24px;
+      }
+  
+      .projectIcon_targetTGT {
+        background: url("~/assets/img/TGTtargetWhite.png") no-repeat center center;
+        background-size:100% 100%;
+        width: 24px;
+        height: 24px;
+      }
+
+      .projectIcon_guide {
+        background: url("~/assets/img/guidWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_grass {
+        background: url("~/assets/img/grassWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_target {
+        background: url("~/assets/img/targetWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_speed {
+        background: url("~/assets/img/speedWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_flexible {
+        background: url("~/assets/img/flexibleWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_train {
+        background: url("~/assets/img/trainWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_passage {
+        background: url("~/assets/img/passageWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_team {
+        background: url("~/assets/img/teamWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_dream {
+        background: url("~/assets/img/dreamWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_practice {
+        background: url("~/assets/img/practiceWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+
+      .projectIcon_industry {
+        background: url("~/assets/img/industryWhite.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+      .projectIcon_young {
+        background: url("~/assets/img/young.png") no-repeat center center;
+        background-size:100% 100%;
+      }
+    }
+    .projectIcon_young {
+      background: url("~/assets/img/young-new.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_guideTGT {
+      background: url("~/assets/img/TGTYE.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_grassTGT {
+      background: url("~/assets/img/TGTgrass.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_targetTGT {
+      background: url("~/assets/img/TGTtarget.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+    .projectIcon_guide {
+      background: url("~/assets/img/guide.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_grass {
+      background: url("~/assets/img/grass.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_target {
+      background: url("~/assets/img/target.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_speed {
+      background: url("~/assets/img/speed.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_flexible {
+      background: url("~/assets/img/flexible.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_train {
+      background: url("~/assets/img/train.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_passage {
+      background: url("~/assets/img/passage.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_team {
+      background: url("~/assets/img/team.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_dream {
+      background: url("~/assets/img/dream.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_practice {
+      background: url("~/assets/img/practice.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectIcon_industry {
+      background: url("~/assets/img/industry.png") no-repeat center center;
+      background-size:100% 100%;
+      width: 24px;
+      height: 24px;
+    }
+
+    .projectTitle {
+      margin-top: 42px;
+      font-size: 24px;
+      height: 26px;
+      line-height: 26px;
+      font-weight: 500;
+      color: #000000;
+    }
+    .projectTitleTGT {
+      margin-top: 22px;
+      font-size: 24px;
+      line-height: 26px;
+      font-weight: 500;
+      color: #1B1B1B;
+      p{
+        margin-top: 15px;
+      }
+    }
+
+    .projectContent {
+      margin-top: 17px;
+      font-size: 15px;
+      line-height: 26px;
+      color: rgba(0,0,0,0.8);
+    }
+    .projectContentTGT{
+      margin-top: 40px;
+      font-size: 15px;
+      line-height: 26px;
+      color: rgba(0,0,0,0.8);
+    }
+  }
+  ul{
+    padding: 0;
+    color: #43494C;
+    li{
+      list-style: inside !important;
+      padding-left: 2em;
+      text-indent: -1.5em;
+    }
+  }
+}
+
+.require {
+  position: relative;
+  background: #F8F8F8;
+
+  .learningDirection{
+    position: absolute;
+    z-index: 9;
+    width: 100vw;
+    background: red;
+    height: 300px;
+  }
+  .requireContent {
+    display: flex;
+    align-items: center;
+    margin-top: 63px;
+    h2 {
+      line-height: 33px;
+      font-size: 24px;
+      font-family: PingFangSC;
+      font-weight: 500;
+      color: rgba(0,0,0,1);
+      margin-bottom: 0;
+    }
+    > div:first-child {
+      flex: 0 0 auto;
+      img {
+        width: 444px;
+        height: auto;
+      }
+    }
+  }
+
+  .requireImg {
+    width: 351px;
+    height: 427px
+  }
+
+  .requireDetail {
+    margin-left: 116px;
+    flex: 1 1 auto;
+
+    .requireItem {
+      padding-top: 26px;
+      &:first-child {
+        padding-top: 0;
+      }
+      h1 {
+        font-weight: 500;
+        color: rgba(0,0,0,1);
+        font-size: 19px;
+        margin-bottom: 9px;
+      }
+      h2 {
+        font-weight: 700;
+      }
+
+      .requireDesc {
+        color: rgba(102,102,102,1);
+        line-height: 18px;
+        font-size: 13px;
+        font-family: PingFangSC;
+        font-weight: normal;
+        color: rgba(102,102,102,1);
+        margin-top: 12px;
+        margin-bottom: 26px;
+      }
+
+    }
+
+    .secondItem {
+      border-top: 1px solid #E2E2E2;
+      padding: 10px 0;
+      &:last-of-type {
+        .requireDesc {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+.process {
+  background: #fff;
+
+  .recruit {
+    margin-top: 60px;
+  }
+}
+
+.GTGinternship{
+    display: flex;
+    align-items: center;
+    padding: 90px 125px 20px;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    .left {
+      width: 47%;
+      cursor: pointer;
+      height: 220px;
+      background: #24A2F8;
+      transform: translateY(0px);
+      transition: all 0.5s ease-in-out;
+      padding: 40px 45px;
+      color: #000;
+    }
+    
+    .right {
+      width: 47%;
+      height: 220px;
+      background: #D2F8FF;
+      cursor: pointer;
+      transform: translateY(0px);
+      transition: all 0.5s ease-in-out;
+      margin-left: auto;
+      padding: 40px 100px;
+      color: #000;
+    }
+    .title{
+      text-align: center;
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 600;
+    }
+    .content{
+      text-align: center;
+      font-family: "PingFang SC";
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 400;
+      margin-top: 30px;
+    }
+    .TGTbag{
+      position: absolute;
+      right: 0;
+      top: 0;
+    }
+    .left:hover {
+      transform: translateY(-16px);
+      background: #24A2F8;
+    }
+    .right:hover {
+      transform: translateY(-16px);
+      background: #D2F8FF;
+    }
+    
+}
+
+.staffVoice {
+  background: #F8F8F8;
+}

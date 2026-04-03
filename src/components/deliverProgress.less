@@ -1,0 +1,178 @@
+.progressBox {
+    padding: 0 40px;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    .line {
+        flex: 1 1 auto;
+        height: 0;
+        border-bottom: 1px dotted rgba(226,226,226,1);
+        transform: translateY(-23px);
+        &.red {
+            border-color: rgba(234,28,28,1);
+        }
+    }
+    .noDescLine {
+        flex: 1 1 auto;
+        height: 0;
+        border-bottom: 1px dotted rgba(226,226,226,1);
+        transform: translateY(-2px);
+        &.red {
+            border-color: rgba(234,28,28,1);
+        }
+    }
+    .item {
+        height: 130px;
+        flex: 0 0 auto;
+        padding: 0 5px;
+        padding-top: 30px;
+        position: relative;
+        .title,
+        .time {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 15px;
+            width: max-content;
+        }
+        .title {
+            top: 0;
+            color: rgba(0,0,0,1);
+        }
+        .time {
+            bottom: 50px;
+            color: #828282;
+        }
+        .subStaus {
+          position: absolute;
+          left: 50%;
+          transform: translateX(-50%);
+          font-size: 15px;
+          width: max-content;
+          bottom: -28px;
+          color: #828282;
+        }
+        .desc{
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 15px;
+            width: max-content;
+            bottom: 0;
+
+        }
+        .testEntry {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 15px;
+            width: max-content;
+            bottom: 0;
+        }
+    }
+    .intentionTimeWrap{
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 15px;
+        width: max-content;
+        padding-top: 12px;
+        .statusWrap{
+            text-align: center;
+            color: #828282;
+        }
+    }
+    .noDescItem {
+        height: 88px;
+        flex: 0 0 auto;
+        padding: 0 5px;
+        padding-top: 30px;
+        position: relative;
+        .title,
+        .time {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 15px;
+            width: max-content;
+        }
+        .title {
+            top: 0;
+            color: rgba(0,0,0,1);
+        }
+        .time {
+            bottom: 0px;
+            color: #828282;
+        }
+        .subStaus {
+          position: absolute;
+          left: 50%;
+          transform: translateX(-50%);
+          font-size: 15px;
+          width: max-content;
+          bottom: -28px;
+          color: #828282;
+        }
+        .desc{
+            position: absolute;
+            // left: 50%;
+            transform: translateX(-50%);
+            font-size: 15px;
+            width: max-content;
+            bottom: 0;
+
+        }
+        .descNew{
+            position: absolute;
+            left: -10px;
+            font-size: 15px;
+            width: max-content;
+            bottom: 0;
+
+        }
+        .testEntry {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 15px;
+            width: max-content;
+            bottom: 0;
+            top: 100%;
+            padding-top: 6px;
+        }
+    }
+
+}
+
+.triangle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: block;
+    width: 13px;
+    height: 13px;
+    margin: auto;
+    background-color: rgba(0, 0, 0, 0.75);
+    content: '';
+    pointer-events: auto;
+    transform: translateY(-18px) rotate(45deg);
+    background: #f7f7f7;
+}
+
+.rectangle {
+    color: #696969;
+    background: #f7f7f7;
+    padding: 5px 15px;
+    display: inline-block;
+    transform: translateX(40%);
+}
+.rectangleContext{
+    color: #696969;
+    background: #f7f7f7;
+    padding: 5px 15px;
+    display: inline-block;
+    // margin-right: -162px;
+}
+
+

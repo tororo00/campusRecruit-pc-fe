@@ -1,0 +1,341 @@
+.talentPage {
+    overflow-y: auto;
+}
+.flexC() {
+    display: flex;
+    align-items: center;
+}
+.tabContent {
+    padding: 104px 139px 170px;
+    .flexC;
+    > div {
+        flex: 1 1 auto;
+        &:first-child {
+            padding-right: 108px;
+        }
+    }
+    > img {
+        flex: 0 0 auto;
+        width: 536px;
+    }
+    .left {
+        .title {
+            .flexC;
+            font-size: 50px;
+            font-family: JDLANGZHENGTI-B--GBK1;
+            font-weight: normal;
+            color: rgba(0,0,0,1);
+            > img {
+                margin-left: 20px;
+                max-height: 40px;
+            }
+        }
+        p {
+            font-size: 15px;
+            line-height: 26px;
+            font-family: PingFangSC;
+            font-weight: normal;
+            color: rgba(0,0,0,0.8);
+            margin-top: 50px;
+        }
+        button {
+            margin-top: 100px;
+            &:hover {
+                opacity: .7;
+            }
+        }
+        :global {
+            .ant-btn-lg {
+                width: 276px;
+                height: 60px;
+                background: rgba(234,28,28,1);
+                border-radius: 2px;
+            }
+        }
+    }
+}@media screen and (min-width: 1500px) {
+    .tabContent {
+        padding: 104px 0 0;
+    }
+}
+
+@media screen and (max-width: 1366px) {
+    .container .body {
+        width: 100%;
+    }
+}
+
+.learningDirection{
+    position: relative;
+    width: calc(100vw - 6px);
+    margin-left: calc(686px - 50vw);
+    height: 798px;
+    background-size: 100% 100%; /* 或 contain，根据需求 */
+    background-repeat: no-repeat;
+    font-size: 24px;
+    min-width: 100px;
+    .requireImg {
+        position: absolute;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -10;
+      }
+    .studyWarp{
+        width: 1366px;
+        margin: 0 auto;
+        color: #202020;
+        padding: 87px 139px 170px;
+        .technologyTitle{
+            font-size: 40px;
+            color: #24A2F8;
+            padding-bottom: 15px;
+        }
+    }
+    @media screen and (max-width: 1366px) {
+        .learningDirection{
+            margin-left: 0;
+            .requireImg {
+                position: absolute;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                z-index: -10;
+              }
+        }
+        .studyWarp {
+            width: 100%;
+        }
+    }
+    .technicalDirection{
+        margin-top: 207px;
+    }
+    
+  ul{
+    padding: 0;
+    margin-top: 20px;
+    font-size: 15px;
+    li{
+      list-style: inside !important;
+      padding-left: 2em;
+      text-indent: -1.5em;
+      color: var(--Colors-Neutral-Text-colorTextSecondary, #6A6A6A);
+    }
+  }
+  .tablist{
+    color: #6E6E6E;
+    min-width: 850px;
+    height: 124px;
+    margin-top: 82px;
+    display: flex;
+    cursor: pointer;
+    div{
+        display: flex;
+        flex: 1;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 15px;
+        border-top: 1px solid #D9D9D9;
+        border-bottom: 1px solid #D9D9D9;
+        padding: 17px;
+    }
+    .active{
+        background: #24A2F8;
+        color: #FFF;
+        border-top: 0;
+        border-bottom: 0;
+        transition: all 0.3s ease-in-out;
+    }
+  }
+}
+.learningDirectionTGT{
+    position: relative;
+    width: calc(100vw - 6px);
+    margin-left: calc(686px - 50vw);
+    height: 873px;
+    background: #F8F8F8;
+    background-size: 100% 100%; /* 或 contain，根据需求 */
+    background-repeat: no-repeat;
+    font-size: 24px;
+    min-width: 100px;
+    .studyWarp{
+        width: 1366px;
+        margin: 0 auto;
+        color: #fff;
+        padding: 104px 139px 170px;
+        .technologyTitle{
+            font-size: 40px;
+        }
+        
+.require {
+    position: relative;
+    background: #F8F8F8;
+  
+.headTitle {
+    font-size: 40px;
+    color: #000000;
+    font-weight: 600;
+  }
+    .learningDirection{
+      position: absolute;
+      z-index: 9;
+      width: 100vw;
+      height: 300px;
+    }
+    .requireContent {
+      display: flex;
+      align-items: center;
+      margin-top: 63px;
+      h2 {
+        line-height: 33px;
+        font-size: 24px;
+        font-family: PingFangSC;
+        font-weight: 500;
+        color: rgba(0,0,0,1);
+        margin-bottom: 0;
+      }
+      > div:first-child {
+        flex: 0 0 auto;
+        img {
+          width: 444px;
+          height: auto;
+        }
+      }
+    }
+  
+    .requireImg {
+      width: 351px;
+      height: 427px
+    }
+  
+    .requireDetail {
+      margin-left: 90px;
+      flex: 1 1 auto;
+  
+      .requireItem {
+        padding-top: 26px;
+        &:first-child {
+          padding-top: 0;
+        }
+        h1 {
+          font-weight: 500;
+          color: rgba(0,0,0,1);
+          font-size: 19px;
+          margin-bottom: 9px;
+        }
+        h2 {
+          font-weight: 700;
+        }
+  
+        .requireDesc {
+          color: rgba(102,102,102,1);
+          line-height: 18px;
+          font-size: 13px;
+          font-family: PingFangSC;
+          font-weight: normal;
+          color: rgba(102,102,102,1);
+          margin-top: 12px;
+          margin-bottom: 26px;
+        }
+  
+      }
+  
+      .secondItem {
+        border-top: 1px solid #E2E2E2;
+        padding: 10px 0;
+        &:last-of-type {
+          .requireDesc {
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+    }
+    @media screen and (max-width: 1366px) {
+        .learningDirectionTGT{
+            margin-left: 0;
+        }
+        .studyWarp {
+            width: 100%;
+        }
+    }
+}
+@media screen and (max-width: 1366px) {
+    .learningDirection{
+        margin-left: 0;
+        .requireImg {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -10;
+          }
+    }
+    .learningDirectionTGT{
+        margin-left: 0;
+    }
+}
+.one{
+    background-image: url('../../assets/img/TGT/one.png');
+    transition: background-image 0.3s ease;
+    background-size: cover;
+    background-repeat: no-repeat; /* 防止SVG重复 */
+    background-position: center; /* 确保图片居中 */
+}
+.two{
+    background-image: url('../../assets/img/TGT/two.png');
+    transition: background-image 0.3s ease;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.three{
+    background: rgb(221, 226, 237);
+    background-image: url('../../assets/img/TGT/three.png');
+    transition: background-image 0.3s ease;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.four{
+    background: rgb(2555, 255, 255);
+    background-image: url('../../assets/img/TGT/four.png');
+    transition: background-image 0.3s ease;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.five{
+    background: rgb(233, 241, 250);
+    background-image: url('../../assets/img/TGT/five.png');
+    transition: background-image 0.3s ease;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.six{
+    background: rgb(254, 254, 254);
+    background-image: url('../../assets/img/TGT/six.png');
+    transition: background-image 0.3s ease;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.seven{
+    background: rgb(223, 237, 249);
+    background-image: url('../../assets/img/TGT/seven.png');
+    transition: background-image 0.3s ease;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.eight{
+    background: rgb(222, 239, 247);
+    background-image: url('../../assets/img/TGT/eight.png');
+    transition: background-image 0.3s ease;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}

@@ -1,0 +1,50 @@
+.recruit {
+    display: flex;
+    //justify-content: space-between;
+
+    .recruitItem {
+      text-align: center;
+      width: 25%;
+      & + .recruitItem {
+        margin-left: 32px;
+      }
+      &.small {
+        //width: 132px;
+        margin-left: unset;
+        .recruitDesc {
+          .recruitContent {
+            line-height: 21px;
+            color: rgba(102,102,102,1);
+          }
+        }
+      }
+      > img {
+        // max-width: 100%;
+        width: 148px;
+      }
+
+      .recruitDesc {
+        margin-top: 60px;
+
+        h1 {
+          line-height: 33px;
+          font-size: 24px;
+          font-family: PingFangSC;
+          font-weight: 500;
+          color: rgba(0,0,0,1);
+          margin: 0;
+          white-space: nowrap;
+        }
+
+        .recruitContent {
+          margin-top: 12px;
+          line-height: 32px;
+          font-size: 15px;
+          font-family: PingFangSC;
+          font-weight: normal;
+          color: rgba(0,0,0,1);
+          word-break: break-all;
+        }
+      }
+    }
+  }

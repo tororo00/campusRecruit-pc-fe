@@ -1,0 +1,87 @@
+.propaganda_main {
+    display: flex;
+    .left {
+        flex: 0 0 auto;
+        width: 240px;
+        border-right: 1px solid rgba(226,226,226,1);
+        p {
+            line-height: 20px;
+            font-size: 18px;
+            font-family: PingFangSC;
+            font-weight: 500;
+            color: rgba(0,0,0,1);
+        }
+        ul {
+            padding-left: 0;
+            margin-top: 32px;
+        }
+        li {
+            line-height: 21px;
+            font-size: 15px;
+            font-family: PingFangSC;
+            font-weight: normal;
+            color: rgba(153,153,153,1);
+            margin-bottom: 14px;
+            &.active {
+                color: rgba(0,0,0,1);
+                span {
+                    border-color: @primary-color
+                }
+            }
+            &:hover {
+                color: rgba(0,0,0,1);
+            }
+            span {
+                cursor: pointer;
+                padding-bottom: 4px;
+                border-bottom: 2px solid #fff;
+            }
+        }
+    }
+    .right {
+        flex: 1 1 auto;
+        padding-left: 52px;
+    }
+    .main_tit {
+        margin-top: 60px;
+        margin-bottom: 65px;
+        line-height: 28px;
+        font-size: 28px;
+        font-family: PingFangSC;
+        font-weight: 500;
+        color: rgba(0,0,0,1);
+        &:first-of-type {
+            margin-top: 0;
+        }
+    }
+    .progressTitle {
+        line-height: 33px;
+        font-size: 24px;
+        font-family: PingFangSC;
+        font-weight: 500;
+        color: rgba(0,0,0,1);
+        margin-top: 48px;
+    }
+    .content {
+        line-height: 21px;
+        font-size: 15px;
+        font-family: PingFangSC;
+        font-weight: normal;
+        color: rgba(102,102,102,1);
+        margin-top: 8px;
+    }
+    .contentBox {
+        .content:first-child {
+            margin-top: 12px;
+        }
+    }
+    .annotaion {
+        line-height: 21px;
+        font-size: 15px;
+        font-family: PingFangSC;
+        font-weight: normal;
+        color: rgba(102,102,102,1);
+        margin-top: 48px;
+        padding-bottom: 49px;
+    }
+}

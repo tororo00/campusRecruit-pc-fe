@@ -1,0 +1,42 @@
+.container{
+    width:100%;
+    position: relative;
+    .body {
+        padding-top: 45px;
+        width: 1366px;
+        margin: 0 auto;
+        &.full {
+            width: 100%;
+        }
+    }
+}
+.containerGray{
+    background-color: rgba(244,245,245,1);
+}
+@media screen and (max-width: 1366px) {
+    .container .body {
+        width: 100%;
+    }
+}
+
+.fixedHead {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 220;
+    height: 0;
+    overflow: hidden;
+    transition: all 100ms ease-in-out;
+    &.show {
+        height: 45px;
+    }
+}
+.dongdong {
+    position: fixed;
+    right: 0;
+    bottom: 100px;
+    width: 120px;
+    cursor: pointer;
+    z-index: 800;
+}

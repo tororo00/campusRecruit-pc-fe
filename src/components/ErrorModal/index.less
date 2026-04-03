@@ -1,0 +1,47 @@
+.flexC() {
+  display: flex;
+  align-items: center;
+}
+.errorContainerWrap {
+  .errorModal {
+    display: flex;
+    color: rgba(0, 0, 0, 1);
+    img {
+      width: 40px;
+      height: 40px;
+      display: block;
+      margin-right: 14px;
+    }
+    .errorTitle {
+      font-size: 16px;
+      font-family: PingFang SC;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .contentFont {
+      font-family: PingFang SC;
+      font-weight: 600;
+    }
+  }
+  .modalButton {
+    margin: 20px 16px 0;
+    button {
+      float: right;
+    }
+  }
+  :global {
+    .ant-modal-content {
+      border-radius: 8px !important;
+    }
+    .ant-modal-footer {
+      padding: 6px 24px 24px;
+      text-align: right;
+      border: none;
+      .ant-btn {
+        color: #f63218;
+        border: 1px solid #f63218;
+        border-radius: 4px;
+      }
+    }
+  }
+}

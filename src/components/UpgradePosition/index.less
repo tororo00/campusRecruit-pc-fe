@@ -1,0 +1,91 @@
+.upgradePositionWrap {
+  position:fixed;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  background-color:rgba(0,0,0,0.3);
+  z-index: 999;
+  .contentWrap{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    padding:22px;
+    border-radius: 5px;
+    background-color: #fff;
+    font-size: 14px;
+    .headerWrap{
+      font-size: 1.2em;
+      color:#333;
+    }
+    .bodyWrap{
+      .bodyTitleWrap{
+        font-size: 1em;
+        color:#666;
+        padding:0.5em 0;
+      }
+      .bodyContentWrap{
+        background-color: rgba(206, 203, 203, 0.1);
+        border-radius: 0.3em;
+        padding:1em;
+        .bodyContentRowWrap{
+          color:#333;
+          font-weight:500;
+          display:flex;
+          & + .bodyContentRowWrap{
+            margin-top:1em;
+          }
+          .bodyContentColWrap{
+            font-weight:400;
+            width:50%;
+            flex-shrink: 0;
+            display:flex;
+            .bodyContentLabelWrap{
+              color:#888;
+            }
+            .bodyContentValueWrap{
+              color:#333;
+              padding-left:0.5em;
+            }
+
+          }
+        }
+      }
+    }
+    .footerWrap{
+      display:flex;
+      justify-content: flex-end;
+      padding-top:1.5em;
+      &>div{
+        cursor: pointer;
+        border-radius: 4px;
+        padding:5px 10px;
+        user-select: none;
+      }
+      .cancelBtn{
+        border: solid 1px #ddd;
+      }
+      .submitBtn{
+        background-color: #ea1c1c;
+        color:#fff;
+        margin-left:1em;
+      }
+    }
+  }
+}
+
+.upgradeNew {
+  :global {
+    .ant-modal-header {
+      border-bottom: none;
+    }
+    .ant-modal-body {
+      padding-top: 0;
+      padding-bottom: 10px;
+    }
+    .ant-modal-footer {
+      border-top: none;
+    }
+  }
+}

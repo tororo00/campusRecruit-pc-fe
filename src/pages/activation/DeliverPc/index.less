@@ -1,0 +1,323 @@
+.deliverWrap {
+	:global{
+		// .ant-select-selection__placeholder{
+		// 	padding-left:4px!important;
+		// }
+		// .ant-select-selection-selected-value{
+		// 	padding-left:4px!important;
+		// }
+		.ant-select-selection__placeholder,.ant-select-selection-selected-value{
+			padding-left:0.8em!important;
+		}
+		// .ant-select-selection-selected-value{
+		// 	padding-left:0.8em!important;
+		// }	
+		.ant-select-selection__rendered{
+			margin-left:0;
+		}
+		.ant-select-search.ant-select-search--inline{
+			padding-left:0.4em;
+		}
+		.ant-select-selection__rendered ul{
+			padding-left:0.2em;
+		}
+	}
+	.questionRowWrap {
+		width: 100%;
+		display: flex;
+		align-items: center;
+		padding-bottom: 20px;
+		font-weight: 400;
+		font-size: 14px;
+		&:first-child {
+			padding-top: 7px;
+		}
+		.questionRowLabelWrap {
+			width: 11em;
+			flex-shrink: 0;
+			color: var(--sys-Text-Primary, #1b1b1b);
+			font-family: PingFang SC;
+			font-size: 14px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: 20px; /* 142.857% */
+			text-align: left;
+			// padding-right:0.5em;
+		}
+		.questionRowValueWrap {
+			width: 100%;
+			max-width: 260px;
+		}
+		.questionRowValueDragWrap {
+			:global {
+				.ant-select-selection--multiple .ant-select-selection__choice {
+					// float: none;
+					width: 90%;
+				}
+				.ownSelectDndWrap {
+					display: block !important;
+					overflow: hidden;
+					height: 100%;
+					& > div {
+						margin-bottom: 3px !important;
+						// transform: translateY(0)!important;
+					}
+					& > div > span {
+						display: flex;
+						justify-content: space-between;
+						align-items: center;
+					}
+				}
+			}
+		}
+	}
+	.questionRowSpace {
+		padding: 20px 0;
+		font-weight: 400;
+		font-size: 14px;
+		color: #999;
+	}
+}
+.deliverWrap.deliverH5Wrap{
+	:global{
+
+		.ant-select-selection__placeholder,.ant-select-selection-selected-value{
+			padding-left:0.8em!important;
+		}
+		// .ant-select-selection-selected-value{
+		// 	padding-left:0.8em!important;
+		// }	
+		.ant-select-selection__rendered{
+			margin-left:0;
+		}
+		.ant-select-search.ant-select-search--inline{
+			padding-left:0.2em;
+			left:0;
+		}
+	}
+
+  .questionRowWrap{
+    display: block;
+  }
+	.questionRowValueWrap{
+		margin-top:6px;
+	}
+}
+
+.deliverWrap {
+	min-height: 280px;
+	border-radius: 6px;
+	:global {
+		border-radius: 1px;
+		.am-list-item .am-input-control input {
+			font-size: 15px;
+		}
+
+		.am-list-item .am-list-line .am-list-content {
+			font-family: PingFang-SC-Medium;
+			font-size: 14px;
+			color: rgba(56, 56, 56, 1);
+		}
+
+		.am-list-item .am-list-line .am-list-extra {
+			font-size: 14px;
+		}
+	}
+	.deliverContent {
+		padding: 32px 32px 8px 32px;
+	}
+}
+
+.titleNew {
+	display: flex;
+	align-items: center;
+}
+
+.bigTitle {
+	font-size: 28px;
+	font-weight: 600;
+	color: rgba(35, 41, 48, 1);
+}
+
+.subTitle {
+	font-size: 14px;
+	font-weight: 500;
+	color: rgba(153, 153, 153, 1);
+	padding-left: 16px;
+}
+
+.formItem {
+	width: 48%;
+	min-height: 73px;
+	float: left;
+
+	> p {
+		&:nth-of-type(1) {
+			font-size: 15px;
+			color: rgba(0, 0, 0, 1);
+			margin-bottom: 5px;
+		}
+
+		&:nth-of-type(2) {
+			font-size: 12px;
+			color: rgba(153, 153, 153, 1);
+			margin-top: 8px;
+		}
+	}
+
+	:global {
+		.ant-select-selection__choice {
+			border: 0;
+		}
+	}
+}
+
+.largeFormItem {
+	width: 100%;
+	height: 103px;
+	float: left;
+
+	> p {
+		&:nth-of-type(1) {
+			margin-bottom: 5px;
+			font-size: 14px;
+			font-family: PingFang SC;
+			font-weight: normal;
+			color: rgba(0, 0, 0, 0.85);
+		}
+
+		&:nth-of-type(2) {
+			font-size: 12px;
+			color: rgba(153, 153, 153, 1);
+			margin-top: 8px;
+		}
+	}
+}
+
+.center {
+	// width: 49.5%;
+	height: auto;
+	//float: left;
+	display: flex;
+	align-items: center;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+.ownSelect {
+	width: 60%;
+}
+
+.deliverSelect {
+	clear: both;
+	margin-top: 10px;
+
+	&:after {
+		content: "";
+		clear: both;
+		display: block;
+	}
+}
+
+.module {
+	margin-top: 20px;
+	display: block;
+
+	.moduleTitle {
+		font-size: 14px;
+		font-family: PingFang SC;
+		color: rgba(153, 153, 153, 1);
+		margin-bottom: 8px;
+	}
+
+	.moduleContent {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: center;
+	}
+}
+
+.dndSelect {
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 100;
+	background: white;
+	border: 1px solid #d9d9d9;
+	border-radius: 4px;
+	//height: 32px;
+	text-align: left;
+	padding: 3px 4px 4px 4px;
+	color: #bfbfbf;
+	:global {
+		.ownSelectDndOutWrap,
+		.ownSelectDndInnerWrap {
+			height: 100%;
+			& > center {
+				height: 100%;
+				& > div {
+					height: 100%;
+				}
+			}
+		}
+	}
+}
+
+.noBorder {
+	position: relative;
+	:global {
+		.ant-select-selection {
+			border: 0;
+			box-shadow: none;
+		}
+	}
+}
+
+.dndSelect:hover {
+	border: 1px solid red;
+}
+
+.ant-modal-footer {
+	padding: 0px;
+}
+
+:global {
+	.ant-select-dropdown {
+		.ant-select-dropdown-menu,
+		.ant-select-dropdown-menu-root,
+		.ant-select-dropdown-menu-vertical {
+			li:hover {
+				// 鼠标 hover 效果
+				background-color: #f5f5fa;
+			}
+
+			background-color: #fff; // 背景色
+		}
+
+		.ant-select-dropdown-menu-item-active {
+			background-color: #f5f5fa; // 展开时。默认选中option的背景色
+		}
+	}
+
+	.ant-modal-content {
+		border-radius: 30%;
+	}
+}
+.editTip {
+	flex: 1;
+	color: #ea1c1c;
+}
+
+.requiredField {
+  &::before {
+    display: inline-block;
+    margin-right: 4px;
+    color: #f5222d;
+    font-size: 14px;
+    font-family: SimSun, sans-serif;
+    line-height: 1;
+    content: '*';
+  }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"/>
+  <title>京东校招</title>
+  <style type="text/css">
+    #root {
+      width: 100%;
+      height: 100%;
+    }
+    #root .root-loading {
+      position: absolute;
+      left: 0px;
+      top: 0px;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.3);
+      display: table;
+    }
+    #root .root-loading .root-loading-cell {
+      display: table-cell;
+      vertical-align: middle;
+    }
+  </style>
+  <script>
+    try{
+      function getUrlParams(url) {
+        const params = {};
+        const queryString = url.split("?")[1];
+        if (queryString) {
+          const paramPairs = queryString.split("&");
+          paramPairs.forEach((paramPair) => {
+            const [key, value] = paramPair.split("=");
+            params[key] = value;
+          });
+        }
+        return params;
+      }
+      function isMobile() {
+        let tempNavigator = navigator || {}
+        const userAgent = tempNavigator.userAgent || tempNavigator.vendor || window.opera;
+
+        // 检查常见的移动设备标识
+        if (/android/i.test(userAgent)) {
+          return true;
+        }
+
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+          return true;
+        }
+
+        return false;
+      }
+
+      if (isMobile()) {
+        console.log("这是一个移动设备");
+          let lct = document.location
+          if(lct.hash.startsWith('#/newDetails')){
+            const urlObj = getUrlParams(lct.href)
+            window.location.replace(`${lct.origin}/api/wx/position/index?type=present#/activityApply?id=${urlObj.activityId}&deliverySource=${urlObj.deliverySource}`)
+          }
+					if(lct.hash.startsWith('#/myThroughCard')){
+            window.location.replace(`${lct.origin}/api/wx/position/index?type=present#/myThroughCard`)
+          }
+
+      } else {
+        console.log("这是一个PC浏览器");
+      }
+    }
+    catch(e){
+      // 报错
+    }
+
+  </script>
+  <script>
+    (function anonymous(){
+      function computed() {var a=document.documentElement.clientWidth||document.body.clientWidth;if(a>1920){a=1920}else{if(a<1024){a=1024}}document.documentElement.style.fontSize=a/13.66+"px"}computed();window.addEventListener("resize", computed, false);
+    })();
+  </script>
+  <!-- <script type="text/javascript">
+    var jaq = jaq || [];
+    jaq.push(['account', 'JA2024_135045']);
+    jaq.push(['domain', 'jd.com']);
+    (function () {
+        var ja = document.createElement('script');
+        ja.type = 'text/javascript';
+        ja.async = true;
+        ja.src = '//wl.jd.com/joya.js';
+        var s = document.getElementsByTagName('script')[0];
+        s.parentNode.insertBefore(ja, s);
+    })()
+  </script> -->
+
+</head>
+<body>
+<div id="root">
+  <div class="root-loading">
+    <div class="root-loading-cell">
+      <div class="lds-ring"><div></div><div></div><div></div><div></div></div>
+    </div>
+  </div>
+</div>
+  <% if (process.env.envConfig === 'prod') { %>
+  <script crossorigin src="//jcap.m.jd.com/home/requireCaptchaPc.js?v=2"></script>
+  <% } else { %>
+  <script src="//beta-jcap.m.jd.com/home/requireCaptchaPc.js?v=2"></script>
+  <% } %>
+<script type="text/javascript" charset="utf8" src="https://storage.360buyimg.com/cjwl/react/16.6.3/react.<%= context.env%>.js"></script>
+<script type="text/javascript" charset="utf8" src="https://storage.360buyimg.com/cjwl/react/16.6.3/react-dom.<%= context.env%>.js"></script>
+</body>
+</html>
